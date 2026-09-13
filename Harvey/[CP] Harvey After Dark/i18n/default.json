@@ -876,85 +876,27 @@
     - drboywonderr
     - thespacehoodie
     - vanejpeg
-    */
+    */      
 
-    /*
-    LOVES
-    ---
-    Oh, how did you know I love this stuff?
-    How sweet of you, @. Thank you.
+    "AfterDark.Gift.Harvey.GiftReaction.Love.1": "Oh, how did you know I love this stuff?$h#$b#How sweet of you, @. Thank you.",
+    "AfterDark.Gift.Harvey.GiftReaction.Love.2": "Ah~ You really shouldn't spoil me like this.$h#$b#There's absolutely no way I could repay you fairly.$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Love.3": "...$7#$b#For me? Seriously?$7#$b#Ah, I swear, I don't think I've been given gifts this amazing in years.$h#$b# Hell, I don't even think half of my patients here know what I truly like...$s",
 
-    Ah~ You really shouldn't spoil me like this.
-    There's absolutely no way I could repay you fairly. 
+    "AfterDark.Gift.Harvey.GiftReaction.Like.1": "Thank you for this. I'll figure out a way to repay you, I swear!$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Like.2": "Gah, I really can't ask for a better patient, can I?$h#$b#Thank you, I really like this stuff.$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Like.3": "Ah, how lovely! I haven't gotten one of these in a hot minute!$h#$b#Thank you, @. This is just what I needed to brighten up my day.$l#$b#Well, getting a chance to talk to you also brightened it... Ah, never mind. Thank you.$h",
 
-    ...(Shock)
-    For me? Seriously?
-    Ah, I swear, I don't think I've been given gifts this amazing in years.
-    Hell, I don't even think half of my patients here know what I truly like...
+    "AfterDark.Gift.Harvey.GiftReaction.Neutral.1": "Oh, for me? Thank you.$h#$b#Ah~ It's always nice to know you were thinking of me.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Neutral.2": "Ah, thank you. I'll be sure to put this to good use.$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Neutral.3": "Oh, you didn't have to!$h#$b#No, seriously, just talking to my favorite patient is enough.#$b#Thank you anyways, @.$l",
 
-    LIKES
-    ---
-    Thank you for this. I'll figure out a way to repay you, I swear! 
-
-    Gah, I really can't ask for a better patient, can I?
-    Thank you, I really like this stuff. 
-
-    Ah, how lovely! I haven't gotten one of these in a hot minute! 
-    Thank you, @. This is just what I needed to brighten up my day.
-    Well, getting a chance to talk to you also brightened it... Ah, never mind. Thank you. 
-
-    NEUTRAL
-    ---
-    Oh, for me? Thank you.
-    Ah~ It's always nice to know you were thinking of me.
-
-    Ah, thank you. I'll be sure to put this to good use. 
-
-    Oh, you didn't have to! 
-    No, seriously, just talking to my favorite patient is enough. 
-    Thank you anyways, @. 
-
-    DISLIKES
-    ---
-    Oh... Uh...
-    How kind of you, I think...
-
-    ...
-    I normally don't accept stuff like this. But I guess for you I can...
-
-    Ah... Are you sure I was the person you wanted to give this to?
-    I guess I can take it...
-
-    HATES
-    ---
-    %Harvey seems to be checking you for some sort of head trauma.
-    Hm? Sorry, it seems as though you might have mild amnesia... I could've sworn I told you how much I hated this stuff...
-
-    ...
-    Is your condition acting up? I think it might be affecting your cognitive functions...
-
-    Hmm... How about you step into my office for an emergency appointment?
-    I think there might be something wrong with you...  It's unlike you to gift people stuff they hate... 
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.Love.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Love.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Love.3": "",
-
-    "AfterDark.Gift.Harvey.GiftReaction.Like.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Like.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Like.3": "",
-
-    "AfterDark.Gift.Harvey.GiftReaction.Neutral.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Neutral.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Neutral.3": "",
-
-    "AfterDark.Gift.Harvey.GiftReaction.Dislike.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Dislike.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Dislike.3": "",
+    "AfterDark.Gift.Harvey.GiftReaction.Dislike.1": "Oh... Uh...$s#$b#How kind of you, I think...$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Dislike.2": "...$s#$b#I normally don't accept stuff like this. But I guess for you I can...$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Dislike.3": "Ah... Are you sure I was the person you wanted to give this to?$s#$b#I guess I can take it...$s",
     
-    "AfterDark.Gift.Harvey.GiftReaction.Hate.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Hate.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Hate.3": "",
+    "AfterDark.Gift.Harvey.GiftReaction.Hate.1": "%Harvey seems to be checking you for some sort of head trauma.#$b#Hm? Sorry, it seems as though you might have mild amnesia... I could've sworn I told you how much I hated this stuff...$a#$b#",
+    "AfterDark.Gift.Harvey.GiftReaction.Hate.2": "...$s#$b#Is your condition acting up? I think it might be affecting your cognitive functions...$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Hate.3": "Hmm... How about you step into my office for an emergency appointment?$a#$b#I think there might be something wrong with you...$s#$v#It's unlike you to gift people stuff they hate...$s",
 
     /*
     Yoba, I used to down this stuff religiously in college.
@@ -984,27 +926,7 @@
     Incredible! Whenever you make another batch of coffee, I'd love another cup. Thank you.
     -> No
     Ah, that's fine. I can't say no to a good cup of coffee no matter where it comes from. Thank you.
-
-    ---
-
-    Oh, perfect timing, I just finished my last cup.
-    You really do know exactly what I need, don't you, my {{LDescript}} little {{LMarriageName}}?
-
-    Mmmm... Coffee and my {{LDescript}} {{LMarriageName}}? I couldn't think of a better combo.
-    Thank you, {{LPetName}}.
-
-    Mmmm... Thank you, but seeing you first thing in the morning gives me the right amount of energy nowadays.
-    Though, I guess this doesn't hurt. 
-
-    Ah~ Thank you my love.
-    Though this cup is amazing, it's no where near as strong as my addiction to you. 
-
-    Sometimes I wonder if it's the coffee or you that perks me up in the mornings.
-    I guess more studies need to be done, don't you agree? 
-
-    Oh, how sweet of you.
-    I guess I do need to keep my energy, especially after...
-    Well...
+   
     */
     "AfterDark.Gift.Harvey.GiftReaction.Coffee.1": "",
     "AfterDark.Gift.Harvey.GiftReaction.Coffee.2": "",
@@ -1012,12 +934,12 @@
     "AfterDark.Gift.Harvey.GiftReaction.Coffee.4": "",
     "AfterDark.Gift.Harvey.GiftReaction.Coffee.5": "",
     "AfterDark.Gift.Harvey.GiftReaction.Coffee.6": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.3": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.4": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.5": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.6": "",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.1": "Oh, perfect timing, I just finished my last cup.$h#$b#You really do know exactly what I need, don't you, my {{LDescript}} little {{LMarriageName}}?$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.2": "Mmmm... Coffee and my {{LDescript}} {{LMarriageName}}? I couldn't think of a better combo.$h#$b#Thank you, {{LPetName}}.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.3": "Mmmm... Thank you, but seeing you first thing in the morning gives me the right amount of energy nowadays.$h#$b#Though, I guess this doesn't hurt.",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.4": "Ah~ Thank you my love.$h#$b#Though this cup is amazing, it's no where near as strong as my addiction to you.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.5": "Sometimes I wonder if it's the coffee or you that perks me up in the mornings.$h#$b#I guess more studies need to be done, don't you agree?$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.6": "Oh, how sweet of you.$h#$b#I guess I do need to keep my energy, especially after...#$b#Well...$l",
 
     /*
     Ooh, what vegetable did you make these with?
