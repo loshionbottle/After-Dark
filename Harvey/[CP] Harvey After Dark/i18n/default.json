@@ -1009,316 +1009,80 @@
     */
 
     // Egg Festival
-    /*
-    I never participated in the actual hunt aspect of this event. If you choose to join in do be careful, I wouldn't want you to sprain an ankle or anything
-
-    Isn't it such a lovely day for an egg hunt? Remember not to dig too deep into the tall grass, yeah? Wouldn't want you to get a tick or something like that. 
-
-    Are you joining the egg hunt this year? Well, remember it's a game above all else. Don't do anything to overexert or harm yourself, yeah? 
-
-    ---
-
-    Make sure you go at a steady pace this year, yeah? Keeping yourself safe is just as important as having fun, petname. 
-    I don't wanna have a repeat of last year where you nearly broke your ankle trying to snatch an egg out of a bush...
-
-    Are you sure you want to compete this year, petname? You could get hurt.... Here, why don't I hide some eggs on the farm and we can have the same fun with just ourselves? 
-
-    Perhaps we could find some use for the eggs you gather today at home.
-    Wait... they are real eggs, right?
-    */
-    "AfterDark.Festival.Harvey.spring13.false.1": "",
-    "AfterDark.Festival.Harvey.spring13.false.2": "",
-    "AfterDark.Festival.Harvey.spring13.false.3": "",
-    "AfterDark.Festival.Harvey.spring13.true.1": "",
-    "AfterDark.Festival.Harvey.spring13.true.2": "",
-    "AfterDark.Festival.Harvey.spring13.true.3": "",
+    "AfterDark.Festival.Harvey.spring13.false.1": "Huh... I don't think I've ever participated in the actual hunt aspect of this event.$h#$b#Well, if you choose to join in, do be careful. I wouldn't want you to sprain an ankle or anything like that.",
+    "AfterDark.Festival.Harvey.spring13.false.2": "Isn't it such a lovely day for an egg hunt?#$b#Remember not to dig too deep into the tall grass, yeah? Wouldn't want you to get a tick or something like that.$h",
+    "AfterDark.Festival.Harvey.spring13.false.3": "Are you joining the egg hunt this year?#$b#Well, remember it's a game above all else. Don't do anything to overexert or harm yourself, yeah?$h",
+    "AfterDark.Festival.Harvey.spring13.true.1": "Make sure you go at a steady pace this year, yeah? Keeping yourself safe is just as important as having fun, {{LPetName}}.#$b# I don't wanna have a repeat of last year where you nearly broke your ankle trying to snatch an egg out of a bush...$s",
+    "AfterDark.Festival.Harvey.spring13.true.2": "Are you sure you want to compete this year, {{LPetName}}? You could get hurt...$s#$b#Here, why don't I hide some eggs on the farm and we can have the same fun with just ourselves?$h",
+    "AfterDark.Festival.Harvey.spring13.true.3": "Perhaps we could find some use for the eggs you gather today at home.#$b#Wait... they are real eggs, right?$8",
 
     // Flower Dance
-    /*
-    ...!
-    Sorry, I didn't expect you to dress up for the festival. You look absolutely stunning by the way.
+    "AfterDark.Festival.Harvey.spring24.false.1": "...!$7#$b#Sorry, I didn't expect you to dress up for the festival. You look absolutely stunning by the way.$l",
+    "AfterDark.Festival.Harvey.spring24.false.2": "The flowers are lovely this year, they are almost the second most beautiful view at this event.$l#$b#What's the first?$7#$b#Ah—um, well...$l",
+    "AfterDark.Festival.Harvey.spring24.false.3": "If you need a bit of help with the steps, just let me know.#$b#I've done this dance more than a few times.$h",
+    "AfterDark.Festival.Harvey.spring24.true.1": "...$l#$b#Have I ever told you how much I love getting to show you off at this event?$l#$b#We will be dancing together, right, {{LPetName}}?$l",
+    "AfterDark.Festival.Harvey.spring24.true.2": "Tell me if you start feeling woozy at all {{LPetName}}.#$b#I'll be right there to catch you if you fall, I promise.$l#$b#You know how strenuous the flower dance can be on your body... I'd hate to see you overexert yourself.$s",
+    "AfterDark.Festival.Harvey.spring24.true.3": "Have I ever told you how I used to secretly hate this dance?#$b#But now...$l#$b#I love any reason to show you off, {{LPetName}}.$l",
+    "AfterDark.Festival.Harvey.DanceAccept": "Yes!$8#$b#Oh... I mean— Yes. Of course. I'd be honored.$h#$b#I'll see you on the dance floor.$l",
+    "AfterDark.Festival.Harvey.DanceAccept.Spouse": "How could I reject such a {{LDescript}} little face like that.$l#$b#C'mon, let's show 'em how it's done.$h",
+    "AfterDark.Festival.Harvey.DanceDeny": "Oh sorry {{LPetName}}, I think it would be better if you sat this one out.$s#$b#I wouldnt hate for you to overdo it for such a silly dance.$h",
 
-    The flowers are lovely this year, they are almost the second most beautiful view at this event. What's the first? Ah um well...
-
-    if you need a bit of help with the steps, just let me know. I've done the Flower Dance more than a few times.
-
-    ---
-
-    ...$l#$B#Have I ever told you how much I love getting to show you off at this event? 
-    We will be dancing together, right, petname? 
-
-    tell me if you start feeling woozy at all [pet name]. I'll be right there to catch you if you fall, i promise.
-    you know how strenuous the flower dance can be on your body... I hate to see you overexert yourself.
-
-    Have I ever told you how I used to secretly hate this dance? But now... I love a reason to show you off, petname. 
-
-    --- 
-
-    Yes! Oh... I mean— Yes. Of course. I'd be honored. I'll see you on the dance floor.
-
-    How could I reject such a {{LDescript}} little face like that. C'mon, let's show 'em how it's done. 
-
-    Oh sorry pet name, I think it would be better if you sat this one out. I wouldnt hate for you to overdo it for such a silly dance
-    */
-    "AfterDark.Festival.Harvey.spring24.false.1": "",
-    "AfterDark.Festival.Harvey.spring24.false.2": "",
-    "AfterDark.Festival.Harvey.spring24.false.3": "",
-    "AfterDark.Festival.Harvey.spring24.true.1": "",
-    "AfterDark.Festival.Harvey.spring24.true.2": "",
-    "AfterDark.Festival.Harvey.spring24.true.3": "",
-    "AfterDark.Festival.Harvey.DanceAccept": "",
-    "AfterDark.Festival.Harvey.DanceAccept.Spouse": "",
-    "AfterDark.Festival.Harvey.DanceDeny": "",
-
-    // Luau 
-    /*
-    As a doctor, the idea of a communal soup really disgusts me, but it's hard to deny local traditions.
-    Did you put anything in? 
-
-    The UV index today is quite high... Hm... Have you put on sunblock yet?
-    Sorry, I know I'm off the clock, but as your doctor, I can't help but wish to see you in perfect health. 
-
-    Ugh, I can't help but dread the possibility of food poisoning coming from the soup.
-    I don't think I'll ever forget the year Sam thought it'd be a fun idea to throw a whole can of expired sardines into the batch.
-    My office was swarming with people for days afterwards.
-
-    --- 
-
-    ...(Shock)
-    Damn, I guess the sun isn't the only scorching hot thing around here.
-    Sorry... Was that too cheesy?
-
-    Oh, petname. Do be wary of eating the soup--I believe they accidentally put something you're allergic to in there.
-    -> I'm not allergic to anything...
-        Oh, how cute that you believe that. Don't eat the soup, @.
-    -> Oh, how tragic...
-        I know how much you were looking forward to it, but I'd rather you not go into shock, @. I can't have my (husband/wife/spouse) getting sick like that again...
-
-    Did you want to move somewhere with more shade, petname?
-    Though you look absolutely radiant, I'd rather you not get heat stroke. 
-    */
-    "AfterDark.Festival.Harvey.summer11.false.1": "",
-    "AfterDark.Festival.Harvey.summer11.false.2": "",
-    "AfterDark.Festival.Harvey.summer11.false.3": "",
-    "AfterDark.Festival.Harvey.summer11.true.1": "",
-    "AfterDark.Festival.Harvey.summer11.true.2": "",
-    "AfterDark.Festival.Harvey.summer11.true.3": "",
+    // Luau  
+    "AfterDark.Festival.Harvey.summer11.false.1": "As a doctor, the idea of a communal soup really disgusts me, but it's hard to deny local traditions.$h#$b#Did you put anything in?",
+    "AfterDark.Festival.Harvey.summer11.false.2": "The UV index today is quite high...$s#$b#Hm... Have you put on sunblock yet?#$b#Sorry, I know I'm off the clock, but as your doctor, I can't help but wish to see you in perfect health.$h",
+    "AfterDark.Festival.Harvey.summer11.false.3": "Ugh, I can't help but dread the possibility of food poisoning coming from the soup.$s#$b#I don't think I'll ever forget the year Sam thought it'd be a fun idea to throw a whole can of expired sardines into the batch.$a#$b#My office was swarming with people for days afterwards.$s",
+    "AfterDark.Festival.Harvey.summer11.true.1": "...$7#$b#Damn, I guess the sun isn't the only scorching hot thing around here.$l#$b#Sorry... Was that too cheesy?$h",
+    "AfterDark.Festival.Harvey.summer11.true.2": "Oh, {{LPetName}}. Do be wary of eating the soup—$s#$b#$y 'I believe they accidentally put something you're allergic to in there._I'm not allergic to anything..._Oh, how cute that you believe that. Don't eat the soup, @.$h_Oh, how tragic..._I know how much you were looking forward to it, but I'd rather you not go into shock, @. I can't have my {{LMarriageName}} getting sick like that again...$s'",
+    "AfterDark.Festival.Harvey.summer11.true.3": "Did you want to move somewhere with more shade, {{LPetName}}?#$b#Though you look absolutely radiant, I'd rather you not get heat stroke.$h",
 
     // Desert Festival
-    /*
-    ...
-    Do be careful out here, @. Those mines are a lot worse than the ones at home.
-    ...As your doctor, I do hope you'll take my worse of caution to heart. I'd rather you not get sicker than you already are. 
-
-    Though the sun's beating down, it's such a perfect day for these festivities.
-    Although, as much as I love seeing you flushed from the heat, you really should wear some sunscreen, @. 
-    Doctor's orders! And make sure you reapply every few hours, yeah?
-
-    Oh... I love coming out here to collect some medicinal herbs I can't quite find back in Pelican Town, but...
-    Ugh, do tell me if you come across any aloe plants while you're running around, yeah?
-    They're quite helpful for wound treatment in a pinch... 
-    
-    ---
-
-    Make sure you stay hydrated out here, yeah?
-    Though I'd love nothing more than to nurse you back to health, I don't need you passing out in front of all these people.
-
-    Do you really have to go into the mines, petname?
-    Why don't you stay here and help me out with a few things. I'm sure I have a spare nurse outfit somewhere. 
-
-    Fancy seeing you here, petname.
-    Did something happen? Did you hurt yourself?
-    Oh... You just wanted to talk--Oh, well, have I ever told you all about the natural remedies found in the desert?
-    Cactus fruit, for example, is wonderful for reducing inflammation, heart health, and managing blood sugar levels. 
-
-    ---
-    I set a few things aside for you. Hope you enjoy them! 
-    */
-    "AfterDark.Festival.Harvey.Desert.1": "",
-    "AfterDark.Festival.Harvey.Desert.2": "",
-    "AfterDark.Festival.Harvey.Desert.3": "",
-    "AfterDark.Festival.Harvey.Desert.Married.1": "",
-    "AfterDark.Festival.Harvey.Desert.Married.2": "",
-    "AfterDark.Festival.Harvey.Desert.Married.3": "",
-    "AfterDark.Festival.Harvey.Desert.Shop": "",
+    "AfterDark.Festival.Harvey.Desert.1": "Do be careful out here, @. Those mines are a lot worse than the ones at home.#$b#...As your doctor, I do hope you'll take my worse of caution to heart. I'd rather you not get sicker than you already are.$s",
+    "AfterDark.Festival.Harvey.Desert.2": "Though the sun's beating down, it's such a perfect day for these festivities.$h#$b#Although, as much as I love seeing you flushed from the heat, you really should wear some sunscreen, @.#$B#Doctor's orders! And make sure you reapply every few hours, yeah?$h",
+    "AfterDark.Festival.Harvey.Desert.3": "Oh... I love coming out here to collect some medicinal herbs I can't quite find back in Pelican Town, but...#$b#Ugh, do tell me if you come across any aloe plants while you're running around, yeah?$s#$b#They're quite helpful for wound treatment in a pinch, but terribly hard to come by...",
+    "AfterDark.Festival.Harvey.Desert.Married.1": "Make sure you stay hydrated out here, yeah?#$b#Though I'd love nothing more than to nurse you back to health, I don't need you passing out in front of all these people.$s",
+    "AfterDark.Festival.Harvey.Desert.Married.2": "Do you really have to go into the mines, {{LPetName}}?$s#$b#Why don't you stay here and help me out with a few things. I'm sure I have a spare nurse outfit somewhere.$h",
+    "AfterDark.Festival.Harvey.Desert.Married.3": "Fancy seeing you here, {{LPetName}}.$l#$b#Wait, did something happen? Did you hurt yourself?$7#$b#Oh... You just wanted to talk—Oh, well, have I ever told you all about the natural remedies found in the desert?$h#$b#Cactus fruit, for example, is wonderful for reducing inflammation, heart health, and managing blood sugar levels.",
+    "AfterDark.Festival.Harvey.Desert.Shop": "I set a few things aside for you. Hope you enjoy them!",
 
     // Moonlight Jellies 
-    /*
-    Did you know out of the thousands of jellyfish species, only about a hundred are strong enough to seriously harm or inflict pain in humans?
-    Though, don't get me wrong, if you get stung by ANY jellyfish, you should still see a medical professional--preferably me, but...
-    Sorry, I really don't know where I was going with this.
-
-    Out of all my time in the valley, I'm surprised I haven't done more research on the moonlight jellies. 
-    Though, I did hear through the grapevine that moonlight jellies in some places are considered an aphrodisiac due to their mystical properties.
-    I... Don't think I could ethically recommend trying that at home though.
-    
-    It really pains me when I hear others spreading that dreaded myth of pee soothing jellyfish stings.
-    There's simply far too many species of jellyfish for that to be a reliable treatment. Not to mention how urine is simply just human waste... Such a disgusting myth if I do say so myself.
-    In the actual case you get stung, you ought to instead see a doctor for proper first aid. Often picking the visible tentacles will immediately soothe pain. 
-
-    ---
-
-    Did  you know there are certain species of jellyfish that are functionally immortal?
-    Really makes you think if we could ever reach that point...
-    I mean, wouldn't it be nice? A true eternity spent with those you love...
-
-    ...$l
-    Y'know, I have a million facts and interesting stories about these jellyfish just swarming in my mind but...
-    Yoba, {{LPetName}}, have I ever told you just how {{LDescript}} you are under the moonlight? 
-
-    I almost wonder what these jellyfish would look like from an aerial point of view...
-    Though, probably wouldn't be nearly as lovely as you, {{LPetName}}.
-    */
-    "AfterDark.Festival.Harvey.summer28.false.1": "",
-    "AfterDark.Festival.Harvey.summer28.false.2": "",
-    "AfterDark.Festival.Harvey.summer28.false.3": "",
-    "AfterDark.Festival.Harvey.summer28.true.1": "",
-    "AfterDark.Festival.Harvey.summer28.true.2": "",
-    "AfterDark.Festival.Harvey.summer28.true.3": "",
+    "AfterDark.Festival.Harvey.summer28.false.1": "Did you know out of the thousands of jellyfish species, only about a hundred are strong enough to seriously harm or inflict pain in humans?#$b#Though, don't get me wrong, if you get stung by ANY jellyfish, you should still see a medical professional—preferably me, but...#$b#Sorry, I really don't know where I was going with this.$h",
+    "AfterDark.Festival.Harvey.summer28.false.2": "Out of all my time in the valley, I'm surprised I haven't done more research on the moonlight jellies.#$b#Though, I did hear through the grapevine that moonlight jellies in some places are considered an aphrodisiac due to their mystical properties.$l#$b#I... Don't think I could ethically recommend trying that at home though.$h",
+    "AfterDark.Festival.Harvey.summer28.false.3": "It really pains me when I hear others spreading that dreaded myth of urine soothing jellyfish stings.$s#$b#There's simply far too many species of jellyfish for that to be a reliable treatment. Not to mention how urine is simply just human waste...$s#$b#Such a disgusting myth if I do say so myself.$a#$b#In the actual case you get stung, you ought to instead see a doctor for proper first aid.#$b#Often picking the visible tentacles will immediately soothe pain.$h",
+    "AfterDark.Festival.Harvey.summer28.true.1": "Did you know there are certain species of jellyfish that are functionally immortal?#$b#Really makes you think if we could ever reach that point...$s#$b#I mean, wouldn't it be nice? A true eternity spent with those you love...$l",
+    "AfterDark.Festival.Harvey.summer28.true.2": "...$l#$b#Y'know, I have a million facts and interesting stories about these jellyfish just swarming in my mind but...$l#$b#Yoba, {{LPetName}}, have I ever told you just how {{LDescript}} you are under the moonlight?$l",
+    "AfterDark.Festival.Harvey.summer28.true.3": "I almost wonder what these jellyfish would look like from an aerial point of view...#$b#Though, probably wouldn't be nearly as lovely as you, {{LPetName}}.$l",
 
     // Fair
-    /*
-    I know my work isn't nearly as important as yours, granted you have a whole town to feed, but...
-    I don't know... Do you think it'd defeat the purpose of a grange display if I put a few herbal remedies I've recently concocted?
-    This competition always makes me feel so left out...
-
-    ...$a
-    Sorry, I'm still a little worked up over a fight I had with Pierre over some of his more... questionable stocking methods.
-    Hm? What do I mean by 'questionable stocking methods'? 
-    Don't worry your {{LDescript}} little head about it. I can handle it.
-
-    ...
-    Mmmm... Are you sure you should be out here? You're looking a little sickly.
-    Here, why don't I go ahead and set up your grange for you? Maybe play a few games on your behalf?
-    Someone in your condition really shouldn't do too many strenuous activities...
-    $e 
-    Oh, you got it? Right... I apologize if I overstepped. 
-    A doctor always worries about his patients, y'know?
-
-    ---
-    Hmm... I've really been wanting to try my hand at the strength test, but...
-    Oh, how embarassing would it be if I failed in front of my {{LMarriageName}}.
-    You wouldn't judge, right?
-
-    Do you think, after all this time helping out on the farm, I'm finally strong enough for the strength test?
-    Would you cheer me on if I tried?
-
-    Do you believe in fate, {{LPetName}}?
-    Agh, I know it's such a silly question, but there is a fortune teller here and well, last time I talked to her...
-    Let's just say things turned out exactly as she predicted.
-    */
-    "AfterDark.Festival.Harvey.fall16.false.1": "",
-    "AfterDark.Festival.Harvey.fall16.false.2": "",
-    "AfterDark.Festival.Harvey.fall16.false.3": "",
-    "AfterDark.Festival.Harvey.fall16.true.1": "",
-    "AfterDark.Festival.Harvey.fall16.true.2": "",
-    "AfterDark.Festival.Harvey.fall16.true.3": "",
+    "AfterDark.Festival.Harvey.fall16.false.1": "I know my work isn't nearly as important as yours, granted you have a whole town to feed, but...$s#$b#I don't know... Do you think it'd defeat the purpose of a grange display if I put a few herbal remedies I've recently concocted?#$n#This competition always makes me feel so left out...$s",
+    "AfterDark.Festival.Harvey.fall16.false.2": "...$a#$b#Sorry, I'm still a little worked up over a fight I had with Pierre over some of his more... questionable stocking methods.$a#$b#Hm? What do I mean by 'questionable stocking methods'?#$b#Don't worry your {{LDescript}} little head about it. I can handle it.$h",
+    "AfterDark.Festival.Harvey.fall16.false.3": "Mmmm... Are you sure you should be out here? You're looking a little sickly.#$b#Here, why don't I go ahead and set up your grange for you? Maybe play a few games on your behalf?$h#$b#Someone in your condition really shouldn't do too many strenuous activities...$s#$e#Oh, you got it? Right... I apologize if I overstepped.#$b#A doctor always worries about his patients, y'know?$h",
+    "AfterDark.Festival.Harvey.fall16.true.1": "Hmm... I've really been wanting to try my hand at the strength test, but...$s#$b#Oh, how embarassing would it be if I failed in front of my {{LMarriageName}}!$8#$b#You wouldn't judge, right?$s",
+    "AfterDark.Festival.Harvey.fall16.true.2": "Do you think, after all this time helping out on the farm, I'm finally strong enough for the strength test?#$b#Would you cheer me on if I tried?$h",
+    "AfterDark.Festival.Harvey.fall16.true.3": "Do you believe in fate, {{LPetName}}?#$b#Agh, I know it's such a silly question, but there is a fortune teller here and well, last time I talked to her...$h#$b#Let's just say things turned out exactly as she predicted.$l",
 
     // Spirit's Eve
-    /*
-    Oh, you look pale. Are you scared, petname? Here, you should come with me through the maze. I'd rather you not pass out on me...
-
-    ...
-    Why are you here, @?
-    As your doctor, I'd have to advise against going any deeper into the maze.
-    We most certainly don't want to awaken any potential heart problems with too much fright.
-
-    Oh, I'm glad we ran into each other here.
-    I do hope nothing's scared you too bad so far, @.
-    Are you alright to keep going? In your condition... I would strongly advise against overexerting yourself. 
-
-    ---
-    Sometimes the thrill of adrenaline makes us feel certain ways, don't you agree, {{LPetName}}?
-    How about we go through the rest of the haunted maze together.. 
-    Maybe find that abandonned little cottage?
-
-    Are you cold out here, {{LPetName}}?
-    Aww, well, I know it might not match your costume but I'd hate for you to get sick out here.
-    How about you take my jacket, yeah? [(S)1018]
-
-    I'm almost a little upset we didn't match this year. I mean... How else is the town supposed to know we're together?
-    ...$s
-    Though... you still look good in your costume, {{LPetName}}.
-    */
-    "AfterDark.Festival.Harvey.fall27.false.1": "",
-    "AfterDark.Festival.Harvey.fall27.false.2": "",
-    "AfterDark.Festival.Harvey.fall27.false.3": "",
-    "AfterDark.Festival.Harvey.fall27.true.1": "",
-    "AfterDark.Festival.Harvey.fall27.true.2": "",
-    "AfterDark.Festival.Harvey.fall27.true.3": "",
+    "AfterDark.Festival.Harvey.fall27.false.1": "Oh, you look pale. Are you scared, {{LPetName}}?$8#$b#Here, you should come with me through the maze.#$b#I'd rather you not pass out on me...$s",
+    "AfterDark.Festival.Harvey.fall27.false.2": "...$a#$b#Why are you here, @?$a#$b#As your doctor, I'd have to advise against going any deeper into the maze.$a#$b#We most certainly don't want to awaken any potential heart problems with too much fright.$s",
+    "AfterDark.Festival.Harvey.fall27.false.3": "Oh, I'm glad we ran into each other here.$h#$b#I do hope nothing's scared you too bad so far, @.$s#$b#Are you alright to keep going? In your condition... I would strongly advise against overexerting yourself.",
+    "AfterDark.Festival.Harvey.fall27.true.1": "Sometimes the thrill of adrenaline makes us feel certain ways, don't you agree, {{LPetName}}?#$b#How about we go through the rest of the haunted maze together?$h#$b#Maybe find that abandoned little cottage?$l",
+    "AfterDark.Festival.Harvey.fall27.true.2": "Are you cold out here, {{LPetName}}?#$b#Aww, well, I know it might not match your costume but I'd hate for you to get sick out here.#$b#How about you take my jacket, yeah?[(S)1018]$h",
+    "AfterDark.Festival.Harvey.fall27.true.3": "I'm almost a little upset we didn't match this year. I mean... How else is the town supposed to know we're together?$s#$b#...$s#$b#Though...$l#$b#You still look good in your costume, {{LPetName}}.$l",
 
     // Ice Festival
-    /*
-    Are you participating this year, @?
-    ... You are?
-    Well, just make sure not to strain yourself too much when reeling in the fish, yeah?
+    "AfterDark.Festival.Harvey.winter8.false.1": "Are you participating this year, @?#$b#...You are?$8#$b#Well, just make sure not to strain yourself too much when reeling in the fish, yeah?$h",
+    "AfterDark.Festival.Harvey.winter8.false.2": "...$s#$b#Sorry, all the ice really makes it easy to get lost in thought.$h#$e#...#$b#What was I thinking about?#$b#Err... It's nothing really—Just...$s#$b#I don't know, taking a look, it's so easy to compare people to the ice around us.#$b#Beautiful, fragile, ephemeral...$s#$n#Though now that I'm hearing myself, I think I might just be going crazy from how cold it is out here.$h#$b#You are warm enough, right? ",
+    "AfterDark.Festival.Harvey.winter8.false.3": "Mmmm... Come closer, you have some snow in your hair.#$b#...#$b#There, I think I got it all.$l#$e#What? I can't worry about my favorite patient now?$l",
+    "AfterDark.Festival.Harvey.winter8.true.1": "Careful not to fall in, {{LPetName}}.$s#$b#Though I am trained in CPR, I'd rather not experience the horror that'd be holding your limp body.$s",
+    "AfterDark.Festival.Harvey.winter8.true.2": "Ugh, I can barely see anything with how bright the snow is...$s#$b#Though, so long as you're here, I don't think I need to look at anything else.$l",
+    "AfterDark.Festival.Harvey.winter8.true.3": "Hmm... I wonder if the ice here is thick enough to skate on...#$b#Wouldn't that be a cute date for us?$h#$b#Oh, I'll have to ask Lewis about setting up a rink out here one of these days...",
 
-    ...
-    Sorry, all the ice really makes it easy to get lost in thought.
-    ... $e
-    What was I thinking about?
-    Err... It's nothing really--Just...
-    I don't know, taking a look, it's so easy to compare people to the ice around us. 
-    Beautiful, fragile, ephemeral...
-    Though now that I'm hearing myself, I think I might just be going crazy from how cold it is out here. 
-    You are warm enough, right?
-
-    Mmmm... Come closer, you have some snow in your hair.
-    ...
-    There, I think I got it all. 
-    $e
-    What? I can't worry about my favorite patient now?$l
-
-    ---
-
-    Careful not to fall in, {{LPetName}}. Though I am trained in CPR, I'd rather not experience the horror that'd be holding your limp body. 
-
-    Ugh, I can barely see anything with how bright the snow is...
-    Though, so long as you're here, I don't think I need to look at anything else.
-
-    Hmm... I wonder if the ice here is thick enough to skate on...
-    Wouldn't that be a cute date for us? 
-    Oh, I'll have to ask Lewis about setting up a rink out here one of these days...
-    */
-    "AfterDark.Festival.Harvey.winter8.false.1": "",
-    "AfterDark.Festival.Harvey.winter8.false.2": "",
-    "AfterDark.Festival.Harvey.winter8.false.3": "",
-    "AfterDark.Festival.Harvey.winter8.true.1": "",
-    "AfterDark.Festival.Harvey.winter8.true.2": "",
-    "AfterDark.Festival.Harvey.winter8.true.3": "",
-
-    // Winter Star
-    /*
-    This festival is set to last another few hours...
-    If you get too cold, let me know and I'll open my clinic up for you, yeah? 
-     
-    Who'd you end up getting for your 'secret friend' this year? 
-    I'm sure anyone'd be lucky to get a gift from you. 
-
-    Have I ever mentioned how fond I am of this festival?
-    Ever since my parents died, I find myself cherishing those around me a lot more.
-    It's just nice to have a formal event dedicated to that, y'know?
-
-    ---
-    Hm? Oh, what am I wishing to get this year?
-    I-Hah... Well, it's a bit embarassing to say, but I think I already received the best present of all.
-    You. 
-
-    Did you know mistletoe is actually poisonous to humans?
-    It actually causes--
-    Err, sorry. You know I can't help myself, {{LPetName}}.
-    Though, despite its nature, I wouldn't mind conforming to another winter feast tradition with you and it sometime. 
-
-    The holiday lights sure are pretty, aren't they, {{LPetName}}?
-    Though, I don't think they could ever hold a candle to you. 
-    You really are the light of my life, you know that?
-    */
-    "AfterDark.Festival.Harvey.winter28.false.1": "",
-    "AfterDark.Festival.Harvey.winter28.false.2": "",
-    "AfterDark.Festival.Harvey.winter28.false.3": "",
-    "AfterDark.Festival.Harvey.winter28.true.1": "",
-    "AfterDark.Festival.Harvey.winter28.true.2": "",
-    "AfterDark.Festival.Harvey.winter28.true.3": "",
+    // Winter Star 
+    "AfterDark.Festival.Harvey.winter28.false.1": "This festival is set to last another few hours...#$b#If you get too cold, let me know and I'll open my clinic up for you, yeah?$h",
+    "AfterDark.Festival.Harvey.winter28.false.2": "Who'd you end up getting for your 'secret friend' this year?#$b#I'm sure anyone'd be lucky to get a gift from you.$s",
+    "AfterDark.Festival.Harvey.winter28.false.3": "Have I ever mentioned how fond I am of this festival?#$b#Ever since my parents died, I find myself cherishing those around me a lot more.$s#$b#It's just nice to have a formal event dedicated to that, y'know?",
+    "AfterDark.Festival.Harvey.winter28.true.1": "Hm? Oh, what am I wishing to get this year?#$b#I-Hah... Well, it's a bit embarassing to say, but I think I already received the best present of all.$h#$b#You.$l",
+    "AfterDark.Festival.Harvey.winter28.true.2": "Did you know mistletoe is actually poisonous to humans?#$b#It actually causes—#$b#Err, sorry. You know I can't help myself, {{LPetName}}.$h#$b#Though, despite its nature, I wouldn't mind conforming to another Winter Feast tradition with you and it sometime.$l",
+    "AfterDark.Festival.Harvey.winter28.true.3": "The holiday lights sure are pretty, aren't they, {{LPetName}}?$h#$b#Though, I don't think they could ever hold a candle to you.$l#$b#You really are the light of my life, you know that?$h",
 
     /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
     █████ █████ ████  █████ █   █  ████ █████ 
