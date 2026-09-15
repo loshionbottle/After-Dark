@@ -898,42 +898,12 @@
     "AfterDark.Gift.Harvey.GiftReaction.Hate.2": "...$s#$b#Is your condition acting up? I think it might be affecting your cognitive functions...$s",
     "AfterDark.Gift.Harvey.GiftReaction.Hate.3": "Hmm... How about you step into my office for an emergency appointment?$a#$b#I think there might be something wrong with you...$s#$v#It's unlike you to gift people stuff they hate...$s",
 
-    /*
-    Yoba, I used to down this stuff religiously in college.
-    You'd think I'd slow down after I graduated but ever since leaving and starting my own practice I feel like I've started to drink more.
-    Oh, thanks by the way.
-
-    Oh, this smells incredible. Did you make it yourself?
-    Thanks, @. This is just the pick-me-up I needed.
-
-    Ah, you spoil me, @. 
-    Did you pick up or brew this just for me? 
-    -> Pick up.
-    Ah, well, nonetheless thank you. It's just how I like it.
-    -> I brewed it for you.
-    Oh... I'll treasure this then. Thank you, petname. 
-
-    How did you know that that's exactly what I was wanting?
-    Oh... And it's exactly how I like it.
-    You truly do spoil me, @.
-
-    Hmm... Oh, thank you.
-    Did you happen to put any sugar in this? 
-    I know I should be the last person saying this, but I can't seem to get my mind off of sweet things lately. It's all I want to consume. 
-
-    Ah~ What a pleasant aroma. Did you grow the coffee beans yourself?
-    -> Yes
-    Incredible! Whenever you make another batch of coffee, I'd love another cup. Thank you.
-    -> No
-    Ah, that's fine. I can't say no to a good cup of coffee no matter where it comes from. Thank you.
-   
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.3": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.4": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.5": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.6": "",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.1": "Yoba, I used to down this stuff religiously in college.$h#$b#You'd think I'd slow down after I graduated but ever since leaving and starting my own practice I feel like I've started to drink more.$s#$b#Oh, thanks by the way.",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.2": "Oh, this smells incredible. Did you make it yourself?$h#$b#Thanks, @. This is just the pick-me-up I needed.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.3": "Ah, you spoil me, @.$h#$b#$y 'Did you pick up or brew this just for me?_Pick up._Ah, well, nonetheless thank you. It's just how I like it.$h_I brewed it for you._Oh... I'll treasure this then. Thank you, {{LPetName}}.$l'",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.4": "How did you know that that's exactly what I was wanting?#$b#Oh... And it's exactly how I like it too.$h#$b#You truly do spoil me, @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.5": "Hmm... Oh, thank you.#$b#Did you happen to put any sugar in this?#$b#I know I should be the last person saying this, but I can't seem to get my mind off of sweet things lately.$h#$b#It's all I want to consume.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.6": "Ah~ What a pleasant aroma.$h#$b#$y 'Did you grow the coffee beans yourself?_Yes_Incredible! Whenever you make another batch of coffee, I'd love another cup. Thank you.$h_No_Ah, that's fine. I can't say no to a good cup of coffee no matter where it comes from. Thank you.$h",
     "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.1": "Oh, perfect timing, I just finished my last cup.$h#$b#You really do know exactly what I need, don't you, my {{LDescript}} little {{LMarriageName}}?$l",
     "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.2": "Mmmm... Coffee and my {{LDescript}} {{LMarriageName}}? I couldn't think of a better combo.$h#$b#Thank you, {{LPetName}}.$l",
     "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.3": "Mmmm... Thank you, but seeing you first thing in the morning gives me the right amount of energy nowadays.$h#$b#Though, I guess this doesn't hurt.",
@@ -941,222 +911,53 @@
     "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.5": "Sometimes I wonder if it's the coffee or you that perks me up in the mornings.$h#$b#I guess more studies need to be done, don't you agree?$l",
     "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.6": "Oh, how sweet of you.$h#$b#I guess I do need to keep my energy, especially after...#$b#Well...$l",
 
-    /*
-    Ooh, what vegetable did you make these with?
-    Oh, don't tell me... Parsnips?!
-    Wait... You didn't just buy these, did you? Man... I was hoping to get farm-fresh ones...
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.1": "Ooh, what vegetable did you make these with?#$b#Oh, don't tell me... Parsnips?!$h#$b#Wait... You didn't just buy these, did you? Man... I was hoping to get farm-fresh ones...$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.2": "Did you make these yourself?$h#$b#Wow... I can't imagine what goes on inside that farm of yours...$l#$b#Ah, yes, yes, thank you! Agh, sorry, I'm just getting giddy thinking about how fresh these are.$7",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.3": "Oh, this batch came in nicely, didn't it? What'd you use for the brine on this one?#$b#Please tell me you added a tad of garlic and red pepper flakes... It always adds a nice kick to them!$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.4": "Ah~ It's so hard getting a fresh batch of pickles around here.$h#$b#I guess we're lucky to have a farmer right up the road, hm?$h#$b#Thanks, @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.1": "Hmm... With how salty these are I don't know if they're the best for your condition, {{LPetName}}.$s#b#I guess it's good you have me here to eat them all for you, yeah?$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.2": "One of these days you're gonna have to teach me how you make these so well, {{LPetName}}.$h#$b#I can't let you do all the work around here, can I?",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.3": "Oh, is this from the batch I made?#$b#I just hope they turned out good.$h#$b#Here, why don't you have the first bite?[342]$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.4": "Hm? Oh, thank you.$h#$b#What'd you put in this batch, hm? It looks different than normal...",   
 
-    Did you make these yourself?
-    Wow... I can't imagine what goes on inside that farm of yours... 
-    Ah, yes, yes, thank you! Agh, sorry, I'm just getting giddy thinking about how fresh these are. 
+    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.1": "Did you cook this yourself?#$b#Ah~ Dare I say this might even be better than Gus', but then again that may just be my soft spot for you speaking.$h#$b#Thank you, {{LPetName}}.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.2": "Ah~ This is one of the few things that'll keep me going in the same way a good cup of coffee does.$h#$b#This was very sweet of you, thanks @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.SuperMeal.1": "Haha... Well, if this isn't just...$h#$b#Super.$h#$b#Sorry, was that too cheesy?$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.SuperMeal.2": "Mmmm... How'd you know I was craving a plate of this, hm?$h#$b#You know me so well, don't you, {{LPetName}}?$l",
+ 
+    "AfterDark.Gift.Harvey.GiftReaction.TruffleOil": "Contrary to one's typical belief, this stuff actually promotes heart health.#$b#Plus... It's not too bad when drizzled on certain potato dishes...$h#$b#Thanks, @. I'll be sure to think of you when I use this next.",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.TruffleOil": "Oh, I always love cooking with this stuff.$h#$b#Have you tried it on pasta? Maybe I could share a recipe with you for a dish I love one of these days.#$b#Or... Maybe we could cook it together?$l",  
 
-    Oh, this batch came in nicely, didn't it? What'd you use for the brine on this one?
-    Please tell me you added a tad of garlic and red pepper flakes... It always adds a nice kick to them! 
+    "AfterDark.Gift.Harvey.GiftReaction.Wine.1": "Ah~ In excess this tends to be detrimental to ones health.#$b#But... A glass every now and then isn't bad.$h#$b#Care to join me?$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Wine.2": "Mmmm... In small amounts even wine has some medicinal benefits.#$b#If given an opportunity, I'd love to sample more vintages from %farmname farm.$h#$b#Thank you.",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Wine.1": "Trying to get me drunk this early in the day, {{LPetName}}?$l#$b#Ah~ Maybe in a few hours I'll open this up and share a glass with you, yeah?$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Wine.2": "Oh, you're evil for this, {{LPetName}}.$h#$b#You know I can't say no to a good bottle of wine like this.$l#$b#How about I cook us up something that goes perfectly with this later, yeah? It can be a little date, just the two of us.$l",
 
-    Ah~ It's so hard getting a fresh batch of pickles around here.
-    I guess we're lucky to have a farmer right up the road, hm?
-    Thanks, @. 
+    // change to hate lmao  
+    "AfterDark.Gift.Harvey.GiftReaction.Apple.1": "...$s#$b#Have you ever heard the saying 'An apple a day keeps the doctor away?'#$b#I mean—I know they're good for your health, but... Not a fan. I mean, why give this to your doctor?$a#$b#Are you that eager to keep me away?$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Apple.2": "...$s#$b#While they certainly do have some medicinal properties, they don't magically remove doctors from your vicinity.$s#$b#This one, however, will.$a",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Apple.1": "Even though we're married you still insist on the old saying about apples?$s#$b#{{PetName}}, you know there's nothing in this world that'll keep me away from you for long.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Apple.2": "{{PetName}}, how many times do I have to tell you?$s#$b#Though you keep trying, there's no way you're getting rid of this doctor.$a#$b#How about you eat it yourself since you're so keen on them?[613]$h",  
+    
+    "AfterDark.Gift.Harvey.GiftReaction.Cooking.1": "Ugh, I haven't had a homemade meal like this in a while.$h#$b#I could get used to you bringing me meals like this, @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Cooking.2": "Ah!$h#$b#$y 'Did you get this from Gus?_No, I made it myself._Really? I didn't know you liked to cook. Thank you for looking out for me. I'm sure its delicious.$7_Yes, got it just for you._Oh, that's so sweet. You shouldn't have! Next time, it's my treat, promise!$h'",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Cooking.1": "Oh, but it was my turn to cook tonight!$h#$b#Ah~ Thank you, {{LPetName}}. I swear, your cooking always tastes better than mine.#$b#Maybe it's due to the fact that anything you create with those {{LDescript}} hands of yours is just heavenly.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.Cooking.2": "Mmmmm... Have I ever told you just how much I love when you cook for me?$l#$b#This smells amazing, thank you, {{LPetName}}.$h", 
 
-    ---
+    "AfterDark.Gift.Harvey.GiftReaction.StarDropTea": "This is a bit more fancy than the cup of joe I'm used to but...#$b#Oh! This is delicious. Thank you, {{LPetName}}.$h#$b#I think I might've found my latest addiction.$l#$e#...$s#$b#Don't tell my other patients I said that.$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.StarDropTea": "Oh~! I haven't had a cup of this in a hot minute...$h#$b#I swear, drinking this is almost as addicting as my daily coffee.#$b#Well... I guess not nearly as addicting as some other things I know of...$l", 
+ 
+    "AfterDark.Gift.Harvey.GiftReaction.RabbitsFoot": "Oh... Uh... Keeping it like this might not be fully sanitary, but properly preserved...#$b#I guess it's a precious gift, thank you. I could always use an extra leg of luck in my field of work.$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.RabbitsFoot": "Oh, look how perfectly preserved this is.$h#$b#Fascinating... And this came from our farm?#$b#You truly are a marvel at this stuff, you know that?$l#$b#Thanks for the extra luck, {{LPetName}}.$h",
 
-    Hmm... With how salty these are I don't know if they're the best for your condition, {{LPetName}}.
-    I guess it's good you have me here to eat them all for you, yeah?
-
-    One of these days you're gonna have to teach me how you make these so well, {{LPetName}}.
-    I can't let you do all the work around here, can I? 
-
-    Oh, is this from the batch I made?
-    I just hope they turned out good.
-    Here, why don't you have the first bite? [342]
-
-    Hm? Oh, thank you.
-    What'd you put in this batch, hm? It looks different than normal...
-
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.Pickles.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Pickles.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Pickles.3": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Pickles.4": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.3": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.4": "",
-
-    /*
-    Did you cook this yourself? 
-    Ah~ Dare I say this might even be better than Gus', but then again that may just be my soft spot for you speaking.
-    Thank you, petname. 
-
-    Ah~ This is one of the few things that'll keep me going in the same way a good cup of coffee does. 
-    This was very sweet of you, thanks @. 
-
-    ---
-
-    Haha... Well, if this isn't just...
-    Super.
-    Sorry, was that too cheesy? 
-
-    Mmmm... How'd you know I was craving a plate of this, hm?
-    You know me so well, don't you, {{LPetName}}?
-
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.SuperMeal.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.SuperMeal.2": "",
-
-    /*
-    Contrary to one's typical belief, this stuff actually promotes heart health. 
-    Plus... It's not too bad when drizzled on certain potato dishes...
-    Thanks, @. I'll be sure to think of you when I use this next.
-
-    Oh, I always love cooking with this stuff.
-    Have you tried it on pasta? Maybe I could share a recipe with you for a dish I love one of these days. 
-    Or... Maybe we could cook it together? 
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.TruffleOil": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.TruffleOil": "",
-
-    /*
-    Ah~ In excess this tends to be detrimental to ones health.
-    But... A glass every now and then isn't bad.
-    Care to join me? 
-
-    Mmmm... In small amounts even wine has some medicinal benefits.
-    If given an opportunity, I'd love to sample more vintages from %farmname. 
-    Thank you.
-
-    ---
-
-    Trying to get me drunk this early in the day, petname? 
-    Ah~ Maybe in a few hours I'll open this up and share a glass with you, yeah? 
-
-    Oh, you're evil for this, petname. 
-    You know I can't say no to a good bottle of wine like this.
-    How about I cook us up something that goes perfectly with this later, yeah? It can be a little date, just the two of us.
-
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.Wine.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Wine.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Wine.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Wine.2": "",
-
-    // change to hate lmao
-    /*
-    ...
-    Have you ever heard the saying "An apple a day keeps the doctor away?"
-    I mean--I know they're good for your health, but... Not a fan. I mean, why give this to your doctor?
-    Are you that eager to keep me away? 
-
-    ...
-    While they certainly do have some medicinal properties, they don't magically remove doctors from your vicinity.
-    This one, however, will.
-
-    ---
-
-    Even though we're married you still insist on the old saying about apples?
-    {{PetName}}, you know there's nothing in this world that'll keep me away from you for long. 
-
-    {{PetName}}, how many times do I have to tell you?
-    Though you keep trying, there's no way you're getting rid of this doctor. 
-    How about you eat it yourself since you're so keen on them? [613]
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.Apple.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Apple.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Apple.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Apple.2": "",
-
-    /*
-    Ugh, I haven't had a homemade meal like this in a while.
-    I could get used to you bringing me meals like this, @.
-
-    Ah! Did you get this from Gus?
-    -> No, I made it myself.
-    Really? I didn't kno wyou liked to cook. Thank you for looking out for me. I'm sure its delicious.
-    -> Yes, got it just for you.
-    Oh, that's so sweet. You shouldn't have! Next time, it's my treat, promise! 
-
-    ---
-
-    Oh, but it was my turn to cook tonight!
-    Ah~ Thank you, petname. I swear, your cooking always tastes better than mine. 
-    Maybe it's due to the fact that anything you create with those {{LDescript}} hands of yours is just heavenly. 
-
-    Mmmmm....
-    Have I ever told you just how much I love when you cook for me? 
-    This smells amazing, thank you, {{LPetName}}.
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.Cooking.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Cooking.2": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Cooking.1": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Cooking.2": "",
-
-    /*
-    This is a bit more fancy than the cup of joe I'm used to but...
-    Oh! This is delicious. Thank you, petname.
-    I think I might've found my latest addiction. 
-    ...
-    Don't tell my other patients I said that. 
-
-    ---
-
-    Oh~! I haven't had a cup of this in a hot minute...
-    I swear, drinking this is almost as addicting as my daily coffee. 
-    Well... I guess not nearly as addicting as some other things I know of...
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.StarDropTea": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.StarDropTea": "",
-
-    /*
-    Oh... Uh... Keeping it like this might not be fully sanitary, but properly preserved...
-    I guess it's a precious gift, thank you. I could always use an extra leg of luck in my field of work. 
-
-    ---
-
-    Oh, look how perfectly preserved this is.
-    Fascinating... And this came from our farm? 
-    You truly are a marvel at this stuff, you know that?
-    Thanks for the extra luck, petname. 
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.RabbitsFoot": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.RabbitsFoot": "",
-
-    /*
-    Ah~
-    It's always wonderful receiving a gift from you, but...
-    You didn't venture too far down into the mines for this did you?
-    Petname... In your condition you shouldn't stress yourself out just for me...
-
-    ---
-
-    This is quite rare, where did you find it? 
-    Oh, and you're giving it to me? Ah~ I'm flattered, @. Thank you.
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.PrismaticShard": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.PrismaticShard": "",
+    "AfterDark.Gift.Harvey.GiftReaction.PrismaticShard": "Ah~ It's always wonderful receiving a gift from you, but...$h#$b#You didn't venture too far down into the mines for this did you?$s#$b#{{Petname}}... In your condition you shouldn't stress yourself out just for me...$a",
+    "AfterDark.Gift.Harvey.GiftReaction.Married.PrismaticShard": "This is quite rare, where did you find it?#$b#Oh, and you're giving it to me? Ah~ I'm flattered, @. Thank you.$h#$b#Wait...$s#$b#This wasn't one of the ones I've given you, is it?$s",
 
     // Birthdays
-    /*
-    Ah~ For me? You didn't have to...
-    Oh, I don't know what to say! It's been a while since I've received a gift on my birthday like this.
-    Thank you, @.
-
-    Mmmm...
-    I'm so lucky my {{LMarriageName}} knows me so well...
-    Now, do you think I could get one extra gift for my birthday, {{LPetName}}?
-
-    ---
-
-    I appreciate that you thought of me, but I truly have no use for stuff like this.
-    Especially on my birthday...
-
-    I guess since we're married I could try and pretend I like this...
-    But seriously? For my birthday my {{LMarriageName}} gifts me this?
-    */
-    "AfterDark.Gift.Harvey.GiftReaction.Positive.Birthday": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Positive.Married.Birthday": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Negative.Birthday": "",
-    "AfterDark.Gift.Harvey.GiftReaction.Negative.Married.Birthday": "",
+    "AfterDark.Gift.Harvey.GiftReaction.Positive.Birthday": "Ah~ For me? You didn't have to...#$b#Oh, I don't know what to say! It's been a while since I've received a gift on my birthday like this.$h#$b#Thank you, @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Positive.Married.Birthday": "Mmmm... I'm so lucky my {{LMarriageName}} knows me so well...$h#$b#Now, do you think I could get one extra gift for my birthday, {{LPetName}}?$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Negative.Birthday": "I appreciate that you thought of me, but I truly have no use for stuff like this.$s#$b#Especially on my birthday...$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Negative.Married.Birthday": "I guess since we're married I could try and pretend I like this...$s#$b#But seriously? For my birthday my {{LMarriageName}} gifts me this?$a",
 
     /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
     █   █  ███  █   █ █████ █████       ████  █████  ███  █      ███   ████ █   █ █████ 
@@ -1166,21 +967,21 @@
     █   █  ███    █   █████ █████       ████  █████ █   █ █████  ███   ███  █████ █████  
     ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- */
 
-    "AfterDark.Movie.Harvey.BeforeMovie.Movie1": "I'm nervous about this one... gulp",
-    "AfterDark.Movie.Harvey.DuringMovie.Movie1.0": "I'm scared!$8",
+    "AfterDark.Movie.Harvey.BeforeMovie.Movie1": "Oh, I've never been too fond of movies like this...$s#$b#Though, with you here I'm sure it'll be fine.$h",
+    "AfterDark.Movie.Harvey.DuringMovie.Movie1.0": "Oh I can't stand to watch!$8",
     "AfterDark.Movie.Harvey.DuringMovie.Movie1.1": "Harvey is shaking!",
-    "AfterDark.Movie.Harvey.AfterMovie.Movie1": "I have a fear of heights, so those soaring aerial shots really got to me... Still, I had a good time overall.$h",
-    "AfterDark.Movie.Harvey.BeforeMovie.Love": "I read a glowing review of this movie in the Zuzu City Times...",
+    "AfterDark.Movie.Harvey.AfterMovie.Movie1": "Those soaring aerial shots really got to me...$s#$b#Still, I had a good time overall.$h",
+    "AfterDark.Movie.Harvey.BeforeMovie.Love": "Oh, I hope this movie is as good as the glowing reviews I read in the Zuzu City Times.$h",
     "AfterDark.Movie.Harvey.DuringMovie.Love": "It really makes you think, doesn't it?",
-    "AfterDark.Movie.Harvey.AfterMovie.Love": "That was outstanding! I'm really glad that you brought me out for this, @.$h",
-    "AfterDark.Movie.Harvey.BeforeMovie.Like": "I don't watch a lot of movies, but this one's been well-received, right?",
+    "AfterDark.Movie.Harvey.AfterMovie.Love": "That was amazing! I'm really glad that you brought me out for this, @.$h",
+    "AfterDark.Movie.Harvey.BeforeMovie.Like": "I don't watch a lot of movies, but I've heard great things about this one.$h#$b#Are you excited, @?",
     "AfterDark.Movie.Harvey.AfterMovie.Like": "That was interesting! I'm going to be thinking about {0} one for a while.",
-    "AfterDark.Movie.Harvey.BeforeMovie.Dislike": "This movie seems a little intense for me...$s",
-    "AfterDark.Movie.Harvey.DuringMovie.Dislike.0": "I feel faint...$8",
+    "AfterDark.Movie.Harvey.BeforeMovie.Dislike": "Are you sure I'm the person you want to watch this movie with...$s",
+    "AfterDark.Movie.Harvey.DuringMovie.Dislike.0": "I feel faint...$s",
     "AfterDark.Movie.Harvey.DuringMovie.Dislike.1": "Harvey's blood pressure is skyrocketing!",
-    "AfterDark.Movie.Harvey.AfterMovie.Dislike": "My body feels inflamed after that movie...$s",
+    "AfterDark.Movie.Harvey.AfterMovie.Dislike": "My body feels weird after that movie...$s",
 
-    "AfterDark.Movie.Harvey.Invite.Spouse": "Movie tickets? Well... yes, I'd love to go with you!$h#$e#It's good to do things like this, I don't want married life to get boring for you!",
+    "AfterDark.Movie.Harvey.Invite.Spouse": "Oh, the movies sound like a wonderful idea, {{LPetName}}!$h#$b#What movie are we watching?#$b#Oh, please tell me it's a romantic one!$h",
 
     /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
     █████ █████ █████ █████ █████ █   █  ███  █         ████  █████  ███  █      ███   ████ █   █ █████ 
