@@ -921,6 +921,7 @@
                 }
             }
         },
+        /*
         {
             "Action": "EditData",
             "Target": "Data/TriggerActions",
@@ -934,6 +935,7 @@
                 }
             }
         },
+        */
         {
             "Action": "EditData",
             "Target": "Data/TriggerActions",

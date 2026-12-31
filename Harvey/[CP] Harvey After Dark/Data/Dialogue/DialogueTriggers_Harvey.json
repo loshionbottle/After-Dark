@@ -1,0 +1,264 @@
+{
+    "Changes": [
+        /*---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        | FLOWER DANCE
+        ----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+        {
+            "Action": "EditData",
+            "Target": "Data/TriggerActions",
+            "When": { 
+                "After Dark Dialogue": "All Dialogue"
+            },
+            "Entries": {
+                "{{ModId}}_AlexDancePartner": {
+                    "Id": "{{ModId}}_AlexDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Alex, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyAlexDance 1"
+                },
+                "{{ModId}}_ElliottDancePartner": {
+                    "Id": "{{ModId}}_ElliottDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Elliott, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyElliottDance 1"
+                },
+                "{{ModId}}_SamDancePartner": {
+                    "Id": "{{ModId}}_SamDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Sam, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveySamDance 1"
+                },
+                "{{ModId}}_SebastianDancePartner": {
+                    "Id": "{{ModId}}_SebastianDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Sebastian, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveySebastianDance 1"
+                },
+                "{{ModId}}_ShaneDancePartner": {
+                    "Id": "{{ModId}}_ShaneDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Shane, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyShaneDance 1"
+                },
+                "{{ModId}}_AbigailDancePartner": {
+                    "Id": "{{ModId}}_AbigailDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Abigail, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyAbigailDance 1"
+                },
+                "{{ModId}}_HaleyDancePartner": {
+                    "Id": "{{ModId}}_HaleyDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Haley, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyHaleyDance 1"
+                },
+                "{{ModId}}_EmilyDancePartner": {
+                    "Id": "{{ModId}}_EmilyDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Emily, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyEmilyDance 1"
+                },
+                "{{ModId}}_LeahDancePartner": {
+                    "Id": "{{ModId}}_LeahDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Leah, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyLeahDance 1"
+                },
+                "{{ModId}}_MaruDancePartner": {
+                    "Id": "{{ModId}}_MaruDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Maru, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyMaruDance 1"
+                },
+                "{{ModId}}_PennyDancePartner": {
+                    "Id": "{{ModId}}_PennyDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Penny, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyPennyDance 1"
+                },
+                // otherwise
+                "{{ModId}}_HarveyDancePartner": {
+                    "Id": "{{ModId}}_HarveyDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Harvey, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC true",
+                    "Action": "AddConversationTopic ADHarveyHarveyDance 1"
+                },
+                // otherwise
+                "{{ModId}}_HarveyNotDancePartner": {
+                    "Id": "{{ModId}}_HarveyNotDancePartner",
+                    "Trigger": "Spiderbuttons.BETAS_DancePartnered",
+                    "Condition": "ITEM_ID Target Harvey, Spiderbuttons.BETAS_ITEM_MOD_DATA Target BETAS/DancePartnered/WasNPC false",
+                    "Action": "AddConversationTopic ADHarveyNotHarveyDance 1"
+                }
+            }
+        },
+        /*---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        | FRIENDSHIP - BACHELORS
+        ----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+        {
+            "Action": "EditData",
+            "Target": "Data/TriggerActions",
+            "When": { 
+                "After Dark Dialogue": "All Dialogue"
+            },
+            "Entries": {
+                "{{ModId}}_AlexJealousy1": {
+                    "Id": "{{ModId}}_AlexJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Alex 4",
+                    "Action": "AddConversationTopic ADHarveyAlexJealousy1 1"
+                },
+                "{{ModId}}_AlexJealousy2": {
+                    "Id": "{{ModId}}_AlexJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Alex 7",
+                    "Action": "AddConversationTopic ADHarveyAlexJealousy2 1"
+                },
+                "{{ModId}}_ElliottJealousy1": {
+                    "Id": "{{ModId}}_ElliottJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Elliott 4",
+                    "Action": "AddConversationTopic ADHarveyElliottJealousy1 1"
+                },
+                "{{ModId}}_ElliottJealousy2": {
+                    "Id": "{{ModId}}_ElliottJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Elliott 7",
+                    "Action": "AddConversationTopic ADHarveyElliottJealousy2 1"
+                },
+                "{{ModId}}_SamJealousy1": {
+                    "Id": "{{ModId}}_SamJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Sam 4",
+                    "Action": "AddConversationTopic ADHarveySamJealousy1 1"
+                },
+                "{{ModId}}_SamJealousy2": {
+                    "Id": "{{ModId}}_SamJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Sam 7",
+                    "Action": "AddConversationTopic ADHarveySamJealousy2 1"
+                },
+                "{{ModId}}_SebastianJealousy1": {
+                    "Id": "{{ModId}}_SebastianJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Sebastian 4",
+                    "Action": "AddConversationTopic ADHarveySebastianJealousy1 1"
+                },
+                "{{ModId}}_SebastianJealousy2": {
+                    "Id": "{{ModId}}_SebastianJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Sebastian 7",
+                    "Action": "AddConversationTopic ADHarveySebastianJealousy2 1"
+                },
+                "{{ModId}}_ShaneJealousy1": {
+                    "Id": "{{ModId}}_ShaneJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Shane 4",
+                    "Action": "AddConversationTopic ADHarveyShaneJealousy1 1"
+                },
+                "{{ModId}}_ShaneJealousy2": {
+                    "Id": "{{ModId}}_ShaneJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Shane 7",
+                    "Action": "AddConversationTopic ADHarveyShaneJealousy2 1"
+                }
+            }
+        },
+        /*---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        | FRIENDSHIP - BACHELORETTES
+        ----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+        {
+            "Action": "EditData",
+            "Target": "Data/TriggerActions",
+            "When": { 
+                "After Dark Dialogue": "All Dialogue"
+            },
+            "Entries": {
+                "{{ModId}}_AbigailJealousy1": {
+                    "Id": "{{ModId}}_AbigailJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Abigail 4",
+                    "Action": "AddConversationTopic ADHarveyAbigailJealousy1 1"
+                },
+                "{{ModId}}_AbigailJealousy2": {
+                    "Id": "{{ModId}}_AbigailJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Abigail 7",
+                    "Action": "AddConversationTopic ADHarveyAbigailJealousy2 1"
+                },
+                "{{ModId}}_EmilyJealousy1": {
+                    "Id": "{{ModId}}_EmilyJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Emily 4",
+                    "Action": "AddConversationTopic ADHarveyEmilyJealousy1 1"
+                },
+                "{{ModId}}_EmilyJealousy2": {
+                    "Id": "{{ModId}}_EmilyJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Emily 7",
+                    "Action": "AddConversationTopic ADHarveyEmilyJealousy2 1"
+                },
+                "{{ModId}}_HaleyJealousy1": {
+                    "Id": "{{ModId}}_HaleyJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Haley 4",
+                    "Action": "AddConversationTopic ADHarveyHaleyJealousy1 1"
+                },
+                "{{ModId}}_HaleyJealousy2": {
+                    "Id": "{{ModId}}_HaleyJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Haley 7",
+                    "Action": "AddConversationTopic ADHarveyHaleyJealousy2 1"
+                },
+                "{{ModId}}_LeahJealousy1": {
+                    "Id": "{{ModId}}_LeahJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Leah 4",
+                    "Action": "AddConversationTopic ADHarveyLeahJealousy1 1"
+                },
+                "{{ModId}}_LeahJealousy2": {
+                    "Id": "{{ModId}}_LeahJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Leah 7",
+                    "Action": "AddConversationTopic ADHarveyLeahJealousy2 1"
+                },
+                "{{ModId}}_MaruJealousy1": {
+                    "Id": "{{ModId}}_MaruJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Maru 2",
+                    "Action": "AddConversationTopic ADHarveyMaruJealousy1 1"
+                },
+                "{{ModId}}_MaruJealousy2": {
+                    "Id": "{{ModId}}_MaruJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Maru 4",
+                    "Action": "AddConversationTopic ADHarveyMaruJealousy2 1"
+                },
+                "{{ModId}}_MaruJealousy3": {
+                    "Id": "{{ModId}}_MaruJealousy3",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Maru 6",
+                    "Action": "AddConversationTopic ADHarveyMaruJealousy3 1"
+                },
+                "{{ModId}}_MaruJealousy4": {
+                    "Id": "{{ModId}}_MaruJealousy4",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Maru 8",
+                    "Action": "AddConversationTopic ADHarveyMaruJealousy4 1"
+                },
+                "{{ModId}}_PennyJealousy1": {
+                    "Id": "{{ModId}}_PennyJealousy1",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Penny 4",
+                    "Action": "AddConversationTopic ADHarveyPennyJealousy1 1"
+                },
+                "{{ModId}}_PennyJealousy2": {
+                    "Id": "{{ModId}}_PennyJealousy2",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_HEARTS Current Penny 7",
+                    "Action": "AddConversationTopic ADHarveyPennyJealousy2 1"
+                }
+            }
+        }
+    ]
+}

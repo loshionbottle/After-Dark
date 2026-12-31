@@ -54,3 +54,8 @@
         - fixed indoor marriage showing .10 (no translation error -- no change to i18n)
     2.1.2
         - Removed {{LAccessory}} from AfterDark.Marriage.Alex.0 and AfterDark.Marriage.Alex.8 [TRANSLATORS THIS EDIT AFFECTS Y'ALL]
+    2.2.0
+        - Changes to i18n: [might affect translators?]
+            - Edited typo in line AfterDark.Jealousy.Alex.Late.Sebastian.1 
+        - Changes to Dialogue Triggers: [doesn't affect translators]
+            - Went from like 1700 lines down to 750... hopefully fixes issues loading in? lol idk man i just work here

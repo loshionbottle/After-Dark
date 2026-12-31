@@ -1,178 +1,448 @@
-// Beefy part of tha mod
 {
     "Changes": [
+        /*------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        ████   ███  █   █ ████   ███  █   █ 
+        █   █ █   █ ██  █ █   █ █   █ ██ ██ 
+        ████  █████ █ █ █ █   █ █   █ █ █ █ 
+        █   █ █   █ █  ██ █   █ █   █ █   █ 
+        █   █ █   █ █   █ ████   ███  █   █ 
+        ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */
         {
-            "LogName": "Alex's Rando Dialogue",
             "Action": "EditData",
             "Target": "Characters/Dialogue/Harvey",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
             "Entries": {
                 // Intro 
-                "Introduction": "i'm like this because i was a lonely child :(",
-
-                // Rando Lines
-                "HitBySlingshot": "{{i18n:Core.Alex.Slingshot}}",
-                "GreenRain": "{{i18n:Core.Alex.GreenRain}}",
-                "GreenRainFinished": "{{i18n:Core.Alex.GreenRainFinished}}",
-                "GreenRain_2": "{{i18n:Core.Alex.GreenRain2}}",
-
-                // Jealousy Lines
-                "married_Sebastian": "{{i18n:Core.Alex.Jealous.Married.Sebastian}}",
-                "married_Shane": "{{i18n:Core.Alex.Jealous.Married.Shane}}",
-                "married_Harvey": "{{i18n:Core.Alex.Jealous.Married.Harvey}}",
-                "married_Elliott": "{{i18n:Core.Alex.Jealous.Married.Elliott |LPetName={{LPetName}}}}",
-                "married_Sam": "{{i18n:Core.Alex.Jealous.Married.Sam}}",
-                "winter_Tue_inlaw_Haley": "{{i18n:Core.Alex.Jealous.Inlaw.Haley}}",
-                "winter_Tue4_inlaw_Haley": "{{i18n:Core.Alex.Jealous.Inlaw4.Haley}}",
-
-                // Flower Dance
-                "FlowerDance_Accept": "{{i18n:Festival.Alex.DanceAccept}}",
-                "FlowerDance_Accept_Spouse": "{{i18n:Festival.Alex.DanceAccept.Spouse |LPetName={{LPetName}}}}",
-                "FlowerDance_Decline": "{{i18n:Festival.Alex.DanceDeny |LPetName={{LPetName}}}}",
-                "danceRejection": "{{i18n:Festival.Alex.DanceDeny |LPetName={{LPetName}}}}",
-
-                // Romance
-                "AcceptBouquet": "{{i18n:Core.Alex.AcceptBouquet |LPetName={{LPetName}}}}",
-                "SpouseStardrop": "{{i18n:Core.Alex.StarDrop}}",
-                "dating_Alex": "{{i18n:Core.Alex.Dating |LPetName={{LPetName}}}}",
-                "dating_Alex_memory_oneday": "{{i18n:Core.Alex.Dating.Memory}}",
-
-                // Git Rejected Binch
-                "RejectBouquet": "{{i18n:Core.Alex.RejectBouquet |LPetName={{LPetName}}}}",
-                "RejectMermaidPendant": "{{i18n:Core.Alex.RejectPendant |LPetName={{LPetName}}}}",
-                "RejectGift_Divorced": "{{i18n:Core.Alex.RejectGift.Divorced}}",
-                "divorced": "{{i18n:Core.Alex.Divorced}}",
-                "breakUp": "{{i18n:Core.Alex.BreakUp |PetName={{PetName}}}}",
-                "dumped_Guys": "{{i18n:Core.Alex.DumpedGuys}}",
-                "secondChance_Guys": "{{i18n:Core.Alex.SecondChanceGuys |LPetName={{LPetName}}}}",
-
-                // Resort
-                "Resort_Entering": "{{i18n:Core.Alex.Resort.Entering}}",
-                "Resort_Leaving": "{{i18n:Core.Alex.Resort.Leaving}}",
-                "Resort_Wander": "{{i18n:Core.Alex.Resort.Wander}}",
-                "Resort_Wander_2": "{{i18n:Core.Alex.Resort.Wander.2}}",
-                "Resort_Shore": "{{i18n:Core.Alex.Resort.Shore}}",
-                "Resort_Chair": "{{i18n:Core.Alex.Resort.Chair}}",
-                "Resort_Towel": "{{i18n:Core.Alex.Resort.Towel}}",
-                "Resort_Towel_2": "{{i18n:Core.Alex.Resort.Towel.2}}",
-                "Resort_Towel_3": "{{i18n:Core.Alex.Resort.Towel.3}}",
-                "Resort_Bar": "{{i18n:Core.Alex.Resort.ResortBar}}",
-                "Resort": "{{i18n:Core.Alex.Resort.Resort}}"
-            }
-        },
-
-        {
-            "LogName": "Alex Rainy Day Dialogue",
-            "Action": "EditData",
-            "Target": "Characters/Dialogue/rainy",
-            "Entries": {
-                "Alex": "{{i18n:Core.Alex.Rain}}"
-            }
-        },
-        {
-            "LogName": "Alex Core Dialogue",
-            "Action": "EditData",
-            "Target": "Characters/Dialogue/Alex",
-            "Entries": {
-                // Questions
-                "Wed_01_old": "{{i18n:Core.Alex.Wed.01.old |LPetName={{LPetName}}}}",
-                "Wed_01_01": "{{i18n:Core.Alex.Wed.01.01}}",
-                "Wed_01_02": "{{i18n:Core.Alex.Wed.01.02 |LPetName={{LPetName}}}}",
-                "Wed_01_03": "{{i18n:Core.Alex.Wed.01.03}}",
-                "summer_Wed_01_old": "{{i18n:Core.Alex.Summer.Wed.01.old}}",
-                "summer_Wed_01_01": "{{i18n:Core.Alex.Summer.Wed.01.01}}",
-                "summer_Wed_01_02": "{{i18n:Core.Alex.Summer.Wed.01.02}}",
-                "summer_Wed_01_03": "{{i18n:Core.Alex.Summer.Wed.01.03 |LPetName={{LPetName}}}}",
-                "fall_Wed_01_old": "{{i18n:Core.Alex.Fall.Wed.01.old}}",
-                "fall_Wed_01_01": "{{i18n:Core.Alex.Fall.Wed.01.01}}",
-                "fall_Wed_01_02": "{{i18n:Core.Alex.Fall.Wed.01.02 |LPetName={{LPetName}}}}",
-
-                "summer_1": "{{i18n:Core.Alex.Summer.1}}",
-                "fall_1": "{{i18n:Core.Alex.Fall.1}}",
-                "winter_1": "{{i18n:Core.Alex.Winter.1}}",
-
-                // Early Hearts
-                "{{WeekDay}}": "{{i18n:Core.Alex.0Heart.{{Random:{{Range: 1, 14}}}} |LPetName={{LPetName}} |PetName={{PetName}}}}",
-                "{{WeekDay}}2": "{{i18n:Core.Alex.{{Season}}.EarlyHeart.{{Random:{{Range: 1, 11}}}} |LPetName={{LPetName}} |PetName={{PetName}}}}",
-                "{{season}}_{{WeekDay}}": "{{i18n:Core.Alex.0Heart.{{Random:{{Range: 1, 14}}}} |LPetName={{LPetName}} |PetName={{PetName}}}}",
-                "{{season}}_{{WeekDay}}2": "{{i18n:Core.Alex.{{Season}}.EarlyHeart.{{Random:{{Range: 1, 11}}}} |LPetName={{LPetName}} |PetName={{PetName}}}}",
-
-                // Mid Hearts
-                "{{WeekDay}}4": "{{i18n:Core.Alex.{{Season}}.MidHeart.{{Random:{{Range: 1, 12}}}} |LPetName={{LPetName}} |LDescript={{LDescript}}}}",
-                "{{WeekDay}}6": "{{i18n:Core.Alex.{{Season}}.MidHeart.{{Random:{{Range: 1, 12}}}} |LPetName={{LPetName}} |LDescript={{LDescript}}}}",
-                "{{season}}_{{WeekDay}}4": "{{i18n:Core.Alex.{{Season}}.MidHeart.{{Random:{{Range: 1, 12}}}} |LPetName={{LPetName}} |LDescript={{LDescript}}}}",
-                "{{season}}_{{WeekDay}}6": "{{i18n:Core.Alex.{{Season}}.MidHeart.{{Random:{{Range: 1, 12}}}} |LPetName={{LPetName}} |LDescript={{LDescript}}}}",
-
-                // Late Hearts
-                "{{WeekDay}}8": "{{i18n:Core.Alex.{{Season}}.LateHeart.{{Random:{{Range: 1, 12}}}} |LPetName={{LPetName}} |PetName={{PetName}} |LDescript={{LDescript}}}}",
-                "{{WeekDay}}10": "{{i18n:Core.Alex.{{Season}}.LateHeart.{{Random:{{Range: 1, 12}}}} |LPetName={{LPetName}} |PetName={{PetName}} |LDescript={{LDescript}}}}",
-                "{{season}}_{{WeekDay}}8": "{{i18n:Core.Alex.{{Season}}.LateHeart.{{Random:{{Range: 1, 12}}}} |LPetName={{LPetName}} |PetName={{PetName}} |LDescript={{LDescript}}}}",
-                "{{season}}_{{WeekDay}}10": "{{i18n:Core.Alex.{{Season}}.LateHeart.{{Random:{{Range: 1, 12}}}} |LPetName={{LPetName}} |PetName={{PetName}} |LDescript={{LDescript}}}}",
+                "Introduction": "{{i18n:AfterDark.Core.Harvey.Introduction}}",
 
                 // Birthday
-                "summer_13": "{{i18n:Core.Alex.Birthday.0 |LPetName={{LPetName}}}}",
-                "summer4_13": "{{i18n:Core.Alex.Birthday.4 |LDescript={{LDescript}}}}",
-                "summer8_13": "{{i18n:Core.Alex.Birthday.8 |LPetName={{LPetName}}}}"
+                "winter_14": "{{i18n:AfterDark.Core.Harvey.Birthday.0}}",
+                "winter4_14": "{{i18n:AfterDark.Core.Harvey.Birthday.4}}",
+                "winter6_14": "{{i18n:AfterDark.Core.Harvey.Birthday.6}}",
+                "winter8_14": "{{i18n:AfterDark.Core.Harvey.Birthday.8}}",
+                "winter10_14": "{{i18n:AfterDark.Core.Harvey.Birthday.10}}",
+
+                // Hospital
+                "Hospital_Tue": "{{i18n:AfterDark.Core.Harvey.Hospital.AppointmentDay.{{Random:{{Range: 1, 10}}}}{{GeneralPlayerEndearment}}}}",
+                "Hospital2": "{{i18n:AfterDark.Core.Harvey.Hospital.2h.{{Random:{{Range: 1,5}}}}{{GeneralPlayerEndearment}}}}",
+                "Hospital4": "{{i18n:AfterDark.Core.Harvey.Hospital.4h.{{Random:{{Range: 1,5}}}}{{GeneralPlayerEndearment}}}}",
+                "Hospital6": "{{i18n:AfterDark.Core.Harvey.Hospital.6h.{{Random:{{Range: 1,5}}}}{{GeneralPlayerEndearment}}}}",
+                "Hospital8": "{{i18n:AfterDark.Core.Harvey.Hospital.8h.{{Random:{{Range: 1,5}}}}}}",
+                
+                // Flower Dance
+                "FlowerDance_Accept": "{{i18n:AfterDark.Festival.Harvey.DanceAccept}}",
+                "FlowerDance_Accept_Spouse": "{{i18n:AfterDark.Festival.Harvey.DanceAccept.Spouse{{GeneralPlayerEndearment}}}}",
+                "FlowerDance_Decline": "{{i18n:AfterDark.Festival.Harvey.DanceDeny{{GeneralPlayerEndearment}}}}",
+
+                // Pos Romance
+                "AcceptBouquet": "{{i18n:AfterDark.Core.Harvey.AcceptBouquet}}",
+                "SpouseStardrop": "{{i18n:AfterDark.Core.Harvey.StarDrop{{GeneralPlayerEndearment}}}}",
+                "dating_Harvey": "{{i18n:AfterDark.Core.Harvey.Dating}}",
+
+                // Neg Romance
+                "RejectBouquet": "{{i18n:AfterDark.Core.Harvey.RejectBouquet}}",
+                "RejectMermaidPendant": "{{i18n:AfterDark.Core.Harvey.RejectMermaidPendant{{GeneralPlayerEndearment}}}}",
+                "RejectGift_Divorced": "{{i18n:AfterDark.Core.Harvey.RejectGift.Divorced}}",
+                "divorced": "{{i18n:AfterDark.Core.Harvey.Divorced}}",
+                "breakUp": "{{i18n:AfterDark.Core.Harvey.BreakUp}}",
+                "dumped_Guys": "{{i18n:AfterDark.Core.Harvey.DumpedGuys}}",
+                "secondChance_Guys": "{{i18n:AfterDark.Core.Harvey.SecondChanceGuys}}",
+
+                // SLingshot
+                "HitBySlingshot": "{{i18n:AfterDark.Core.Harvey.Slingshot}}",
+
+                // Green Rain
+                "GreenRain": "{{i18n:AfterDark.Core.Harvey.GreenRain}}",
+                "GreenRain_2": "{{i18n:AfterDark.Core.Harvey.GreenRain2}}",
+
+                "Resort_Entering": "{{i18n:AfterDark.Core.Harvey.Resort.Entering}}",
+                "Resort": "{{i18n:AfterDark.Core.Harvey.Resort}}",
+                "Resort_Leaving": "{{i18n:AfterDark.Core.Harvey.Resort.Leaving}}",
+                "Resort_Shore": "{{i18n:AfterDark.Core.Harvey.Resort.Shore}}",
+                "Resort_Chair": "{{i18n:AfterDark.Core.Harvey.Resort.Chair}}",
+                "Resort_Bar": "{{i18n:AfterDark.Core.Harvey.Resort.ResortBar}}"
             }
         },
         {
-            "LogName": "Alex's Movie Dialogue",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/rainy",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
+            "Entries": {
+                "Harvey": "{{i18n:AfterDark.Core.Harvey.Rain.{{Random:{{Range: 1, 5}}}}{{GeneralPlayerEndearment}}}}"
+            }
+        },
+         {
+            "Action": "EditData",
+            "Target": "Data/ExtraDialogue",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
+            "Entries": {
+                "SummitEvent_Dialogue3_Harvey": "{{i18n:AfterDark.Extra.Harvey.Summit}}}"
+            }
+        },
+        /*------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+         ████  ███  ████  █████ 
+        █     █   █ █   █ █     
+        █     █   █ ████  ████  
+        █     █   █ █   █ █     
+         ████  ███  █   █ █████ 
+        ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */
+        {
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Harvey",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
+            "Entries": {
+                // earlyheart
+                "{{WeekDay}}": "{{i18n:AfterDark.Core.Harvey.{{Season}}.EarlyHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+                "{{season}}_{{WeekDay}}": "{{i18n:AfterDark.Core.Harvey.{{Season}}.EarlyHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+                "{{WeekDay}}2": "{{i18n:AfterDark.Core.Harvey.{{Season}}.EarlyHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+                "{{season}}_{{WeekDay}}2": "{{i18n:AfterDark.Core.Harvey.{{Season}}.EarlyHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+
+                // midheart
+                "{{WeekDay}}4": "{{i18n:AfterDark.Core.Harvey.{{Season}}.MidHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+                "{{season}}_{{WeekDay}}4": "{{i18n:AfterDark.Core.Harvey.{{Season}}.MidHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+                "{{WeekDay}}6": "{{i18n:AfterDark.Core.Harvey.{{Season}}.MidHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+                "{{season}}_{{WeekDay}}6": "{{i18n:AfterDark.Core.Harvey.{{Season}}.MidHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+
+                // highkheart
+                "{{WeekDay}}8": "{{i18n:AfterDark.Core.Harvey.{{Season}}.LateHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+                "{{season}}_{{WeekDay}}8": "{{i18n:AfterDark.Core.Harvey.{{Season}}.LateHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+                "{{WeekDay}}10": "{{i18n:AfterDark.Core.Harvey.{{Season}}.LateHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}",
+                "{{season}}_{{WeekDay}}10": "{{i18n:AfterDark.Core.Harvey.{{Season}}.LateHeart.{{Random:{{Range: 1, 14}}}}{{GeneralPlayerEndearment}}}}"
+            }
+        },
+        {
+            "LogName": "Harvey Conversation Topics - Unmarried",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Harvey",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
+            "Entries": {
+                "cropMatured_(O)Carrot": "{{i18n:AfterDark.Core.Harvey.Conversation.Carrots}}",
+                "cropMatured_(O)282": "{{i18n:AfterDark.Core.Harvey.Conversation.Cranberries}}",
+                "cropMatured_(O)454": "{{i18n:AfterDark.Core.Harvey.Conversation.AncientFruit}}",
+                "cropMatured_(O)268": "{{i18n:AfterDark.Core.Harvey.Conversation.Starfruit}}",
+                "cropMatured_(O)304": "{{i18n:AfterDark.Core.Harvey.Conversation.Hops}}",
+                "cropMatured_(O)395": "{{i18n:AfterDark.Core.Harvey.Conversation.Coffee}}",
+                
+                "mineArea_40": "{{i18n:AfterDark.Core.Harvey.Mines.40{{GeneralPlayerEndearment}}}}",
+                "mineArea_80": "{{i18n:AfterDark.Core.Harvey.Mines.80{{GeneralPlayerEndearment}}}}",
+                "mineArea_121": "{{i18n:AfterDark.Core.Harvey.Mines.121}}"
+            }
+        },
+        /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        █████ █████  ███  █      ███  █   █ █████ █   █    
+          █   █     █   █ █     █   █ █   █ █      █ █        
+          █   ████  █████ █     █   █ █   █ █████   █    
+        █ █   █     █   █ █     █   █ █   █     █   █        
+        ███   █████ █   █ █████  ███  █████ █████   █      
+        ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- */
+        {
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Harvey",
+            "When": {
+                "After Dark Dialogue": "All Dialogue"
+            },
+            "Entries": {
+                "dating_Alex": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Alex}}",
+                "married_Alex": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Alex}}",
+                "dating_Elliott": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Elliott{{GeneralPlayerEndearment}}}}",
+                "married_Elliott": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Elliott}}",
+                "dating_Sam": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Sam{{GeneralPlayerEndearment}}}}",
+                "married_Sam": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Sam{{GeneralPlayerEndearment}}}}",
+                "dating_Sebastian": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Sebastian{{GeneralPlayerEndearment}}}}",
+                "married_Sebastian": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Sebastian{{GeneralPlayerEndearment}}}}",
+                "dating_Shane": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Shane}}",
+                "married_Shane": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Shane}}",
+                
+                "dating_Abigail": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Abigail{{GeneralPlayerEndearment}}}}",
+                "married_Abigail": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Abigail}}",
+                "dating_Emily": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Emily}}",
+                "married_Emily": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Emily}}",
+                "dating_Haley": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Haley{{GeneralPlayerEndearment}}}}",
+                "married_Haley": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Haley{{GeneralPlayerEndearment}}}}",
+                "dating_Leah": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Leah}}",
+                "married_Leah": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Leah}}",
+                "dating_Maru": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Maru}}",
+                "married_Maru": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Maru}}",
+                "dating_Penny": "{{i18n:AfterDark.Core.Harvey.Jealous.Dating.Penny{{GeneralPlayerEndearment}}}}",
+                "married_Penny": "{{i18n:AfterDark.Core.Harvey.Jealous.Married.Penny{{GeneralPlayerEndearment}}}}"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Harvey",
+            "When": { "After Dark Dialogue": "All Dialogue" },
+            "Entries": {
+                "ADHarveyAlexJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Alex.1{{GeneralPlayerEndearment}}}}",
+                "ADHarveyAlexJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Alex.2{{GeneralPlayerEndearment}}}}",
+                "ADHarveyElliottJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Elliott.1{{GeneralPlayerEndearment}}}}",
+                "ADHarveyElliottJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Elliott.2{{GeneralPlayerEndearment}}}}",
+                "ADHarveySamJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Sam.1{{GeneralPlayerEndearment}}}}",
+                "ADHarveySamJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Sam.2{{GeneralPlayerEndearment}}}}",
+                "ADHarveySebastianJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Sebastian.1{{GeneralPlayerEndearment}}}}",
+                "ADHarveySebastianJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Sebastian.2{{GeneralPlayerEndearment}}}}",
+                "ADHarveyShaneJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Shane.1{{GeneralPlayerEndearment}}}}",
+                "ADHarveyShaneJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Shane.2{{GeneralPlayerEndearment}}}}",
+
+                "ADHarveyAbigailJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Abigail.1{{GeneralPlayerEndearment}}}}",
+                "ADHarveyAbigailJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Abigail.2{{GeneralPlayerEndearment}}}}",
+                "ADHarveyEmilyJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Emily.1}}",
+                "ADHarveyEmilyJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Emily.2}}",
+                "ADHarveyHaleyJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Haley.1{{GeneralPlayerEndearment}}}}",
+                "ADHarveyHaleyJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Haley.2{{GeneralPlayerEndearment}}}}",
+                "ADHarveyLeahJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Leah.1}}",
+                "ADHarveyLeahJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Leah.2}}",
+                "ADHarveyMaruJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Early.Maru.1}}",
+                "ADHarveyMaruJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Early.Maru.2}}",
+                "ADHarveyMaruJealousy3": "{{i18n:AfterDark.Jealousy.Harvey.Late.Maru.1{{GeneralPlayerEndearment}}}}",
+                "ADHarveyMaruJealousy4": "{{i18n:AfterDark.Jealousy.Harvey.Late.Maru.2}}",
+                "ADHarveyPennyJealousy1": "{{i18n:AfterDark.Jealousy.Harvey.Late.Penny.1}}",
+                "ADHarveyPennyJealousy2": "{{i18n:AfterDark.Jealousy.Harvey.Late.Penny.2}}"
+            }
+        },
+        /*------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+         ████ █████ █████ █████ 
+        █       █   █       █   
+        █  ██   █   ████    █   
+        █   █   █   █       █   
+         ███  █████ █       █  
+        ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */
+        // he hates apples now me thinks
+        {
+            "Action": "EditData",
+            "Target": "Data/NPCGiftTastes",
+            "Entries": {
+                  "Harvey": "It's for me? This is my favorite stuff! It's like you read my mind./348 237 432 395 342/That's such a nice gift. Thank you!/-81 -79 -7 402 614 418 422 436 438 442 444 422/Hmm... Are you sure this is healthy?/-4 424 426 330 233 232 238 234 223 222 221 220 216 211 210 208 206 205/...I think I'm allergic to this./296 245 397 396 394 393 392 613/Thanks. That's very kind of you.//"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Harvey",
+            "When": {
+                "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue"
+            },
+            "Entries": {
+                "AcceptGift_Loved": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Early.Love.{{Random:{{Range: 1,2}}}}}}",
+                "AcceptGift_Liked": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Early.Like.{{Random:{{Range: 1,2}}}}}}",
+                "AcceptGift_Neutral": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Early.Neutral.{{Random:{{Range: 1,2}}}}{{GeneralPlayerEndearment}}}}",
+                "AcceptGift_Disliked": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Early.Dislike.{{Random:{{Range: 1,2}}}}{{GeneralPlayerEndearment}}}}",
+                "AcceptGift_Hated": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Early.Hate.{{Random:{{Range: 1,2}}}}}}",
+
+                // defense book
+                "AcceptGift_(O)Book_Defense": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.DefenseBook.Early.false.{{Random:{{Range: 1, 2}}}}}}",
+                // complete breakfast
+                "AcceptGift_(O)201": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.CompleteBreakfast.Early.false.{{Random:{{Range: 1, 2}}}}{{GeneralPlayerEndearment}}}}",
+                // radish salad
+                "AcceptGift_(O)609": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.RadishSalad}}",
+                // salmon dinner
+                "AcceptGift_(O)212": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.SalmonDinner.Early.false.{{Random:{{Range: 1, 2}}}}}}",
+                // field snack
+                "AcceptGift_(O)403": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.FieldSnack.Early.false.{{Random:{{Range: 1, 3}}}}}}",
+
+                // big egg
+                "AcceptGift_(O)174": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.BigEgg.Early.false.{{Random:{{Range: 1, 2}}}}}}",
+                "AcceptGift_(O)182": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.BigEgg.Early.false.{{Random:{{Range: 1, 2}}}}}}",
+                // frog egg
+                "AcceptGift_(TR)FrogEgg": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.FrogEgg.Early.false}}",
+                // parrot egg
+                "AcceptGift_(TR)ParrotEgg": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.ParrotEgg.Early.false}}",
+                // golden egg
+                "AcceptGift_(O)928": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.GoldenEgg.Early.false}}",
+                
+                // category: cooking
+                "AcceptGift_category_cooking": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Cooking.Early.false.{{Random:{{Range: 1, 2}}}}}}",
+
+                // rabbits foot
+                "AcceptGift_(O)446": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.RabbitsFoot.Early.false}}",
+                // prismatic shard
+                "AcceptGift_(O)74": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.PrismaticShard.Early.false}}",
+                // stardrop tea
+                "AcceptGift_(O)StardropTea": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.StarDropTea.Early.false}}",
+
+                // BIRTHDAY   
+                "AcceptBirthdayGift_Positive": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Positive.Birthday.Early.false}}",
+                "AcceptBirthdayGift_Negative": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Negative.Birthday.Early.false}}"
+                
+            }
+        }, 
+        {
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Harvey",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
+            "Entries": {
+                // generic
+                "AcceptGift_Loved": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Love.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}",
+                "AcceptGift_Liked": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Like.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}",
+                "AcceptGift_Neutral": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Neutral.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}",
+                "AcceptGift_Disliked": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Dislike.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}",
+                "AcceptGift_Hated": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Hate.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}",
+
+                // Coffee
+                "AcceptGift_(O)395": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Coffee.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 6}}}}{{GeneralPlayerEndearment}}}}",
+                // Pickles
+                "AcceptGift_(O)342": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Pickles.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 4}}}}{{GeneralPlayerEndearment}}}}",
+                // SuperMeals
+                "AcceptGift_(O)237": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.SuperMeal.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 2}}}}{{GeneralPlayerEndearment}}}}",
+                // Truffle Oil
+                "AcceptGift_(O)432": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.TruffleOil.{{Relationship:Harvey |contains=Married}}}}",
+                // Wine
+                "AcceptGift_(O)348": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Wine.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 2}}}}{{GeneralPlayerEndearment}}}}",
+                // Apple
+                "AcceptGift_(O)613": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Apple.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 2}}}}{{GeneralPlayerEndearment}}}}",
+                // Cooking
+                "AcceptGift_category_cooking": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Cooking.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 2}}}}{{GeneralPlayerEndearment}}}}",
+
+                // Stardrop Tea
+                "AcceptGift_(O)StardropTea": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.StarDropTea.{{Relationship:Harvey |contains=Married}}{{GeneralPlayerEndearment}}}}",
+                // Rabbits Foot
+                "AcceptGift_(O)446": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.RabbitsFoot.{{Relationship:Harvey |contains=Married}}{{GeneralPlayerEndearment}}}}",
+                // Prismatic Shard
+                "AcceptGift_(O)74": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.PrismaticShard.{{Relationship:Harvey |contains=Married}}{{GeneralPlayerEndearment}}}}",
+                
+                // Birthday Universals
+                "AcceptBirthdayGift_Positive": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Positive.Birthday.{{Relationship:Harvey |contains=Married}}{{GeneralPlayerEndearment}}}}",
+                "AcceptBirthdayGift_Negative": "{{i18n:AfterDark.Gift.Harvey.GiftReaction.Negative.Birthday.{{Relationship:Harvey |contains=Married}}{{GeneralPlayerEndearment}}}}"
+            }
+        }, 
+        /*------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        █████ █████ █████ █████ █████ █   █  ███  █     
+        █     █     █       █     █   █   █ █   █ █     
+        ████  ████  █████   █     █    █ █  █████ █     
+        █     █         █   █     █    █ █  █   █ █     
+        █     █████ █████   █   █████   █   █   █ █████ 
+        ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */ 
+        {
+            "LogName": "Harvey's Festival Dialogue",
+            "Action": "EditData",
+            "Target": "Data/Festivals/spring13, Data/Festivals/spring24, Data/Festivals/summer11, Data/Festivals/summer28, Data/Festivals/fall16, Data/Festivals/fall27, Data/Festivals/winter8, Data/Festivals/winter25",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
+            "Entries": {
+                "Harvey": "{{i18n:AfterDark.Festival.Harvey.{{TargetWithoutPath}}.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}",
+                "Harvey_y2": "{{i18n:AfterDark.Festival.Harvey.{{TargetWithoutPath}}.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}",
+                "Harvey_spouse": "{{i18n:AfterDark.Festival.Harvey.{{TargetWithoutPath}}.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}",
+                "Harvey_spouse_y2": "{{i18n:AfterDark.Festival.Harvey.{{TargetWithoutPath}}.{{Relationship:Harvey |contains=Married}}.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}"
+            }
+       },
+       {
+            "Action": "EditData",
+            "Target": "Strings/1_6_Strings",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
+            "Entries": {
+                "DesertFestival_Harvey": "{{i18n:AfterDark.Festival.Harvey.Desert.{{Random:{{Range: 1, 3}}}}}}",
+                "DesertFestival_Harvey_marriage": "{{i18n:AfterDark.Festival.Harvey.Desert.Married.{{Random:{{Range: 1, 3}}}}{{GeneralPlayerEndearment}}}}",
+                "Shop_Harvey": "{{i18n:AfterDark.Festival.Harvey.Desert.Shop}}"
+            }
+       },
+       // JEALOUSY DANCE LINES
+       {
+            "LogName": "Harvey's Dance Jealousy Lines",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Harvey",
+            "When": { "After Dark Dialogue": "All Dialogue" },
+            "Entries": {
+                "ADHarveyAlexDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Alex.Memory}}",
+                "ADHarveyElliottDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Elliott.Memory{{GeneralPlayerEndearment}}}}",
+                "ADHarveySamDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Sam.Memory{{GeneralPlayerEndearment}}}}",
+                "ADHarveySebastianDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Sebastian.Memory{{GeneralPlayerEndearment}}}}",
+                "ADHarveyShaneDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Shane.Memory}}",
+
+                "ADHarveyAbigailDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Abigail.Memory}}",
+                "ADHarveyHaleyDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Haley.Memory}}",
+                "ADHarveyEmilyDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Emily.Memory{{GeneralPlayerEndearment}}}}",
+                "ADHarveyLeahDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Leah.Memory{{GeneralPlayerEndearment}}}}",
+                "ADHarveyMaruDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Maru.Memory}}",
+                "ADHarveyPennyDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Penny.Memory}}",
+
+                "ADHarveyHarveyDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.Harvey.Memory{{GeneralPlayerEndearment}}}}",
+                "ADHarveyNotHarveyDance": "{{i18n:AfterDark.FestivalJealousy.Harvey.HasPartner.NotHarvey.Memory{{GeneralPlayerEndearment}}}}"
+            }
+       },
+       /*------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+        █   █ █████ █████  ████ 
+        ██ ██   █   █     █     
+        █ █ █   █   █████ █     
+        █   █   █       █ █     
+        █   █ █████ █████  ████ 
+        ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ */
+        {
             "Action": "EditData",
             "Target": "Strings/MovieReactions",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
             "Entries": {
-                "Alex_summer_movie_1_BeforeMovie": "{{i18n:Movie.Alex.summer.movie.1.BeforeMovie}}",
-                "Alex_summer_movie_1_AfterMovie": "{{i18n:Movie.Alex.summer.movie.1.AfterMovie}}",
-                "Alex_love_BeforeMovie": "{{i18n:Movie.Alex.love.BeforeMovie |LPetName={{LPetName}}}}",
-                "Alex_love_AfterMovie": "{{i18n:Movie.Alex.love.AfterMovie}}",
-                "Alex_like_BeforeMovie": "{{i18n:Movie.Alex.like.BeforeMovie}}",
-                "Alex_like_AfterMovie": "{{i18n:Movie.Alex.like.AfterMovie}}",
-                "Alex_dislike_BeforeMovie": "{{i18n:Movie.Alex.dislike.BeforeMovie |LDescript={{LDescript}}}}",
-                "Alex_dislike_AfterMovie": "{{i18n:Movie.Alex.dislike.AfterMovie}}"
+                "Harvey_spring_movie_1_BeforeMovie": "{{i18n:AfterDark.Movie.Harvey.BeforeMovie.Movie1}}",
+                "Harvey_spring_movie_1_DuringMovie": "{{i18n:AfterDark.Movie.Harvey.DuringMovie.Movie1.0}}",
+                "Harvey_spring_movie_1_DuringMovie_2": "{{i18n:AfterDark.Movie.Harvey.DuringMovie.Movie1.1}}",
+                "Harvey_spring_movie_1_AfterMovie": "{{i18n:AfterDark.Movie.Harvey.AfterMovie.Movie1}}",
+                "Harvey_love_BeforeMovie": "{{i18n:AfterDark.Movie.Harvey.BeforeMovie.Love}}",
+                "Harvey_love_DuringMovie": "{{i18n:AfterDark.Movie.Harvey.DuringMovie.Love}}",
+                "Harvey_love_AfterMovie": "{{i18n:AfterDark.Movie.Harvey.AfterMovie.Love}}",
+                "Harvey_like_BeforeMovie": "{{i18n:AfterDark.Movie.Harvey.BeforeMovie.Like}}",
+                "Harvey_like_AfterMovie": "{{i18n:AfterDark.Movie.Harvey.AfterMovie.Like}}",
+                "Harvey_dislike_BeforeMovie": "{{i18n:AfterDark.Movie.Harvey.BeforeMovie.Dislike}}",
+                "Harvey_dislike_DuringMovie": "{{i18n:AfterDark.Movie.Harvey.DuringMovie.Dislike.0}}",
+                "Harvey_dislike_DuringMovie_2": "{{i18n:AfterDark.Movie.Harvey.DuringMovie.Dislike.1}}",
+                "Harvey_dislike_AfterMovie": "{{i18n:AfterDark.Movie.Harvey.AfterMovie.Dislike}}"
             }
         },
         {
-            "LogName": "Cute Little String Edits",
             "Action": "EditData",
-            "Target": "Strings/StringsFromMaps",
+            "Target": "Strings/Characters",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
             "Entries": {
-                "BathHouse_MensLocker.4": "{{i18n:Strings.Alex.Bathhouse.Locker}}",
-
-                "JoshHouse.3": "{{i18n:Strings.Alex.JoshHouse.3}}",
-                "JoshHouse.4": "{{i18n:Strings.Alex.JoshHouse.4}}",
-                "JoshHouse.5": "{{i18n:Strings.Alex.JoshHouse.5}}",
-                "JoshHouse.6": "{{i18n:Strings.Alex.JoshHouse.6}}",
-                "JoshHouse.7": "{{i18n:Strings.Alex.JoshHouse.7}}",
-                "JoshHouse.8": "{{i18n:Strings.Alex.JoshHouse.8}}",
-                "JoshHouse.9": "{{i18n:Strings.Alex.JoshHouse.9}}",
-                "JoshHouse.10": "{{i18n:Strings.Alex.JoshHouse.10}}"
+                "MovieInvite_Spouse_Harvey": "{{i18n:AfterDark.Movie.Harvey.Invite.Spouse{{GeneralPlayerEndearment}}}}"
             }
         },
         {
-            "LogName": "Special Section *just* for Alex's Trashcan",
-            "Action": "EditData",
-            "Target": "Strings/Locations",
-            "Entries": {
-                "JoshHouse_Alex_Trash": "{{i18n:Strings.Alex.JoshHouse.Trash}}"
-            }
-        },
-        {
-            "LogName": "Alex Animation Dialogue",
             "Action": "EditData",
             "Target": "Strings/animationDescriptions",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
             "Entries": {
-                "alex_lift_weights": "{{i18n:Strings.Alex.LiftingWeights.{{Random: {{Range: 1, 3}}}} |LPetName={{LPetName}}}}"
+                "harvey_radio": "{{i18n:AfterDark.Strings.Harvey.Radio}}",
+                "harvey_examine_left": "{{i18n:AfterDark.Strings.Harvey.Radio}}"
             }
         },
         {
-            "LogName": "Other Random Strings",
             "Action": "EditData",
-            "Target": "Strings/schedules/Alex",
+            "Target": "Strings/StringsFromMaps",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
             "Entries": {
-                "winter_17.000": "{{i18n:Strings.Alex.winter.17.000}}",
-                "marriage_Mon.000": "{{i18n:Strings.Alex.marriage.Mon.000 |LPetName={{LPetName}}}}",
-                "summer_16.000": "{{i18n:Strings.Alex.summer.16.000}}",
-                "summer_16.001": "{{i18n:Strings.Alex.summer.16.001}}",
-                "Sun.000": "{{i18n:Strings.Alex.Sun.000}}",
-                "Sun.000_married": "{{i18n:Strings.Alex.Sun.000.married |LPetName={{LPetName}}}}"
+                "HarveyRoom.1": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.1}}",
+                "HarveyRoom.2": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.2}}",
+                "HarveyRoom.3": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.3}}",
+                "HarveyRoom.4": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.4}}",
+                "HarveyRoom.5": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.5}}",
+                "HarveyRoom.6": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.6}}",
+                "HarveyRoom.7": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.7}}",
+                "HarveyRoom.8": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.8}}",
+                "HarveyRoom.9": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.9}}",
+                "HarveyRoom.10": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.10}}",
+                "HarveyRoom.11": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.11}}",
+                "HarveyRoom.12": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.12}}",
+                "HarveyRoom.13": "\"{{i18n:AfterDark.Strings.Harvey.HarveyRoom.13}}\"",
+                "HarveyRoom.14": "{{i18n:AfterDark.Strings.Harvey.HarveyRoom.14}}"//,
+
+                /*
+                "Hospital.1": "",
+                "Hospital.2": "",
+                "Hospital.3": "",
+                "Hospital.4": "",
+                "Hospital.5": "",
+                "Hospital.6": "",
+                "Hospital.7": "",
+                */
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Strings/schedules/Harvey",
+            "When": { "After Dark Dialogue": "All Dialogue, No Jealousy Dialogue" },
+            "Entries": {
+                "Fri.000": "{{i18n:AfterDark.Strings.Harvey.Fri.000}}",
+                "marriageJob.000": "{{i18n:AfterDark.Strings.Harvey.marriageJob.000{{GeneralPlayerEndearment}}}}",
+                "Fri.001": "{{i18n:AfterDark.Strings.Harvey.Fri.001}}",
+                "marriage_Mon.001": "{{i18n:AfterDark.Strings.Harvey.marriage.Mon.001}}",
+                "marriage_Mon.000": "{{i18n:AfterDark.Strings.Harvey.marriage.Mon.000{{GeneralPlayerEndearment}}}}",
+                "Sat.000": "{{i18n:AfterDark.Strings.Harvey.Sat.000}}",
+                "winter_15.000": "{{i18n:AfterDark.Strings.Harvey.winter.15.000}}"
             }
         }
     ]

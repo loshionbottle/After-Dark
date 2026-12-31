@@ -62,7 +62,7 @@
     */
 
     // Introduction
-    "AfterDark.Core.Harvey.Introduction": "...$7#$b#Sorry, I didn't mean to stare. You must be the new farmer everyone's been going on about.$h#$e#Wait, before you go, I think I see something on your neck...$8#$b#You should swing by my office one of these days and I'll check it out for you.#$b#@? Was it?$l",
+    "AfterDark.Core.Harvey.Introduction": "...$7#$b#Sorry, I didn't mean to stare! You must be the new farmer everyone's been going on about.$h#$e#Wait, before you go, I think I see something on your neck...$8#$b#You should swing by my office one of these days and I'll check it out for you.#$b#@? Was it?$l",
 
     // Rain
     "AfterDark.Core.Harvey.Rain.1": "You're soaked! Goodness...$8#$b#%Harvey's eyes linger for a moment longer than polite on your drenched shirt.#$b#Ahem... Let me fetch you a towel.#$b#Would you like to borrow one of my sweaters or an umbrella since you're going to be out a bit longer?",
@@ -86,7 +86,7 @@
     "AfterDark.Core.Harvey.Hospital.AppointmentDay.2": "Oh, is it our appointment time already?#$b#Here, let me grab you a gown to change into.#$b#...$a#$b#What do you mean you don't need a gown for a blood draw?$a#$b#Are you questioning my decisions as a doctor, {{LPetName}}?$a",
     "AfterDark.Core.Harvey.Hospital.AppointmentDay.3": "Tch...$a#$b#Looks like my stethoscope is broken.$a#$b#I guess after 10 years, I'm bound for a new one, right?$h#$b#Anyways, I guess I'll have to listen to your heart and lungs the old fashioned way for today's appointment.#$B#Y'know, ear to your back, hand on your stomach to keep you from moving away.$l",
     "AfterDark.Core.Harvey.Hospital.AppointmentDay.4": "Hmm...#$b#Looks like we're out of tongue compressors for today's appointment.$s#$b#Do you mind if we do things the old fashioned way?#$b#I promise, I'll be gentle with my fingers.$l",
-    "AfterDark.Core.Harvey.Hospital.AppointmentDay.5": "Hmm... I have a new formula for treatment I'd like to try out, do tell me if it works better for you, yeah? $t adHarveyMakeHealthWorse",
+    "AfterDark.Core.Harvey.Hospital.AppointmentDay.5": "Hmm... I have a new formula for treatment I'd like to try out, do tell me if it works better for you, yeah?#$b#$t adHarveyMakeHealthWorse",
     "AfterDark.Core.Harvey.Hospital.AppointmentDay.6": "Ah, right on time.$h#$b#I'm so glad you're taking your health so seriously, @.#$b#Go find a seat in the back, I'll be there shortly.",
     "AfterDark.Core.Harvey.Hospital.AppointmentDay.7": "Hey, you're early today.$h#$b#Oh, I was meaning to suggest, if needles scare you, I can always give you some medicine to knock you out.#$b#Not for long, of course!$8",
     "AfterDark.Core.Harvey.Hospital.AppointmentDay.8": "How about we switch arms for today's appointment, yeah?#$b#I don't want too many people curious about your time here...$s",
@@ -118,37 +118,36 @@
     "AfterDark.Core.Harvey.Hospital.8h.5": "Ugh, the medication for your treatment is on back order.$s#$b#So, just for today, take it easy, please.#$b#If you need a break while you're in town, you can always stop by here.$h#$b#Or, if you want a more private area, you can always use my apartment.$l",
 
     // Pos Romantic Shit
-    "AfterDark.Core.Harvey.AcceptBouquet": "",
-    "AfterDark.Core.Harvey.StarDrop": "",
-    "AfterDark.Core.Harvey.Dating": "",
+    "AfterDark.Core.Harvey.AcceptBouquet": "...$7#$b#For me?$7#$e#...$h#$e#Sorry, you just have no idea how happy I am right now.$h",
+    "AfterDark.Core.Harvey.StarDrop": "I know you're too stubborn to let me be around you all the time, so hopefully this'll give you enough strength in replace of my help.#$b#I love you, {{LPetName}}.$l",
+    "AfterDark.Core.Harvey.Dating": "...$l#$b#How did I get so lucky with you?$l",
 
     // Neg Romantic Shit
-    "AfterDark.Core.Harvey.RejectBouquet": "",
-    "AfterDark.Core.Harvey.RejectPendant": "",
-    "AfterDark.Core.Harvey.RejectGift.Divorced": "",
-    "AfterDark.Core.Harvey.Divorced": "",
-    "AfterDark.Core.Harvey.BreakUp": "",
-    "AfterDark.Core.Harvey.DumpedGuys": "",
-    "AfterDark.Core.Harvey.SecondChanceGuys": "",
+    "AfterDark.Core.Harvey.RejectBouquet": "...$s#$b#As much as I'd love to accept this, I don't think either of us are quite at that point yet.$s",
+    "AfterDark.Core.Harvey.RejectPendant": "...$h#$b#Sorry, as much as I love how eager you are to get married to me, I don't think I know you quite well enough to accept this.#$b#I'm close to accepting, but I'd love to get to know you a little more, {{LPetName}}.$l",
+    "AfterDark.Core.Harvey.RejectGift.Divorced": "...$s#$b#Sorry, I'm still not over what happened. I can't accept that.$s",
+    "AfterDark.Core.Harvey.Divorced": "I think it'd be best for you to see another doctor.$a#$b#I can't remain professional around you anymore.$s#$b#I'll see if I can get a referral drafted...$s",
+    "AfterDark.Core.Harvey.BreakUp": "...$8#$b#Are you serious? But what about—$8#$b#...$s#$b#I guess if you're serious about it...$s",
+    "AfterDark.Core.Harvey.DumpedGuys": "Sorry, I don't have time for your appointments anymore.$a",
+    "AfterDark.Core.Harvey.SecondChanceGuys": "I need you back in my life, @.$s#$b#I'm willing to forget what happened if you choose me and only me this time.$s",
 
     // SlingShot
-    "AfterDark.Core.Harvey.Slingshot": "",
+    "AfterDark.Core.Harvey.Slingshot": "Y'know, once is an accident, but multiple times?$a",
 
     // Green Rain
-    "AfterDark.Core.Harvey.GreenRain": "",
-    "AfterDark.Core.Harvey.GreenRain2": "",
-    "AfterDark.Core.Harvey.GreenRainFinished": "",
+    "AfterDark.Core.Harvey.GreenRain": "Why do you keep running around in this weather?$a#$b#You have no idea how this phenomena will affect you, @!$a",
+    "AfterDark.Core.Harvey.GreenRain2": "Hmm... I guess I was a bit hasty in my judgements about the weather before...#$b#It almost seems as though the rain is healthy for you? I mean, it certainly encourages plant growth.$h",
 
     // Resort
-    "AfterDark.Core.Harvey.Resort.Entering": "",
-    "AfterDark.Core.Harvey.Resort": "",
-    "AfterDark.Core.Harvey.Resort.Leaving": "",
-    "AfterDark.Core.Harvey.Resort.Shore": "",
-    "AfterDark.Core.Harvey.Resort.Chair": "",
-    "AfterDark.Core.Harvey.Resort.Bar": "",
+    "AfterDark.Core.Harvey.Resort.Entering": "Oh, man. I can't remember the last time I've gotten to take a break like this.$h#$b#Would you care to walk with me for a bit?",
+    "AfterDark.Core.Harvey.Resort": "...$s#$b#Would you be disappointed if I told you I had never learned how to swim?$s#$b#Can you?",
+    "AfterDark.Core.Harvey.Resort.Leaving": "...$a#$b#Did you get sunburnt while out here?$a#$b#Here, turn around, I'll apply some aloe vera to soothe the pain.",
+    "AfterDark.Core.Harvey.Resort.Shore": "Ten... Eleven...#$b#...#$b#...!$8#$b#Oh, @!$7#$b#...$h#$b#Sorry, I'm just trying to count how many shells I can find.$h#$b#Care to join me? We could make a game out of it.",
+    "AfterDark.Core.Harvey.Resort.Chair": "You look like you could use some rest.#$b#Here, why don't you have a seat next to me?$h",
+    "AfterDark.Core.Harvey.Resort.Bar": "Make sure you're staying hydrated out here, yeah? This sun is killer.#$b#Here, let me buy you a drink.#$b#No, I insist!$h#$b#There's something comforting about getting to take care of you once in a while.[873]$l",
 
     // Summit
-    "Extra.Harvey.Summit": "When I'm next to you, I'm not even scared of falling off this cliff and dashing onto the sharp rocks below...$l\"/jump Harvey/shake Harvey 1000/pause 1000/speak Harvey \"...$8#$b#I... I love and admire you very much, @...$l\"",
+    "Extra.Harvey.Summit": "When I'm next to you, I'm not even scared of falling off this cliff and dashing onto the sharp rocks below...$l\"/pause 1000/speak Harvey \"...$8#$b#I... I love and admire you very much, @...$l\"",
 
     /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
      ████ █████ █   █ █████ ████  █████  ████       ████  █████  ███  █      ███   ████ █   █ █████ 
@@ -234,13 +233,13 @@
 
     "AfterDark.Core.Harvey.Summer.MidHeart.1": "I've been interested in learning more about the psychology aspect of medicine, but...#$b#Ugh, the library here really isn't the best for that.$s#$b#Maybe I should pay a visit the Zuzu city soon...",
     "AfterDark.Core.Harvey.Summer.MidHeart.2": "Have you ever heard of the milgram experiment?#$b#Well, to cut things short, it essentially tested the willingness of participants to obey an authority figure despite conflicts with their conscience.#$b#...#$b#Do you think you'd follow someone, despite the heinous things they might ask you to do, {{LPetName}}?$l",
-    "AfterDark.Core.Harvey.Summer.MidHeart.3": "U was diubg sine readubg tge itger dat abd stynbked yoib a few books about the 'dancing plague'.#$b#Apparently contemporaries blamed 'divine punishment' or 'hot blood' for the mass hysteria that happened in 1518.#$b#While the doctor part of me wants to blame potential ergot poisoning and just plain religious fears...$s#$b#I can't help but admire how divine punishment can show itself in mysterious ways, don't you agree?",
+    "AfterDark.Core.Harvey.Summer.MidHeart.3": "I was doing some reading the other day and stumbled upon a few books about the 'dancing plague'.#$b#Apparently contemporaries blamed 'divine punishment' or 'hot blood' for the mass hysteria that happened in 1518.#$b#While the doctor part of me wants to blame potential ergot poisoning and just plain religious fears...$s#$b#I can't help but admire how divine punishment can show itself in mysterious ways, don't you agree?",
     "AfterDark.Core.Harvey.Summer.MidHeart.4": "How are you faring lately? You aren't over exerting yourself, are you?#$b#I worry about you, dealing with that illness and doing all that hard farmwork when the heat is bearing down...$s",
     "AfterDark.Core.Harvey.Summer.MidHeart.5": "We should have a safeword when you call me, so I know when you're okay versus when you need help.#$b#You know I'd be there in a heartbeat to take care of you, {{LPetName}}.$l#$b#Err, as your doctor that is.$h",
     "AfterDark.Core.Harvey.Summer.MidHeart.6": "Ugh, all this heat is making me sweat up a storm.$s#$b#I don't know how others can maintain facial hair, it all just... accumulates.$s#$b#Do you think I should shave it? Maybe it's time for something new...",
     "AfterDark.Core.Harvey.Summer.MidHeart.7": "...#$b#...$a#$b#Have you been running around this entire time without sunscreen? You look red.$a#$b#Ugh, come on. I'll take you to an exam room to help you apply some since you clearly can't do it on your own.$a",
     "AfterDark.Core.Harvey.Summer.MidHeart.8": "Oh, how lovely! I didn't think I'd get a chance to see you today!$h#$b#Well, since you're here, I think I could fit you in for a little checkup.#$b#How are you feeling with your disease and all?#$b#Is the heat having any effect on you at all?",
-    "AfterDark.Core.Harvey.Summer.MidHeart.9": "Ah, @. I was just coming to warn you about how long exposure to the sun can typically cause dizziness in patients with your disorder.#$b#If you ever need to lay down, you're more than welcome to in my be—$l#$b#Err, the clinic!$7#$b#Just let Mari know I let you.$h",
+    "AfterDark.Core.Harvey.Summer.MidHeart.9": "Ah, @. I was just coming to warn you about how long exposure to the sun can typically cause dizziness in patients with your disorder.#$b#If you ever need to lay down, you're more than welcome to in my be—$l#$b#Err, the clinic!$7#$b#Just let Maru know I let you.$h",
     "AfterDark.Core.Harvey.Summer.MidHeart.10": "Just because it's summer doesn't mean you can't get sick, you know.#$b#I've seen some of the stuff you do on that farm, {{LPetName}}.$a#$b#You should really wash your hands more often, given your condition and all.$s",   
     "AfterDark.Core.Harvey.Summer.MidHeart.11": "Yoba, this heat is absolutely killing me.$s#$b#I could really use an iced coffee right about now.$s#$b#Ah~ Would that be nice? Having a coffee shop here in the valley?$h",
     "AfterDark.Core.Harvey.Summer.MidHeart.12": "I know I should be grateful for the overall lack of illness in summer, but I can't help but worry for some of my patients.$s#$b#I'm sure this one patient's knees are absolutely killing him right about now.$s#$b#Speaking of, are you growing any peppers?#$b#I'm sure they'd help out a villager or two with their natural pain-relief properties.$h",
@@ -296,7 +295,7 @@
     "AfterDark.Core.Harvey.Fall.LateHeart.1": "This season always brings the loveliest shades of reds and oranges to the leaves.#$b#...$l#$b#Hm...$l#$b#I can't wait to see just how many different shades your face can make too.$l",
     "AfterDark.Core.Harvey.Fall.LateHeart.2": "I can almost feel the winter breezes coming through already.$s#$b#Though, at least this year I can enjoy them with you.$l",
     "AfterDark.Core.Harvey.Fall.LateHeart.3": "...$l#$b#Sorry? I was staring?$7#$b#Sorry, I can't help it!$h#$b#I swear, I fall faster than the leaves whenever you're around, {{LPetName}}.$l",
-    "AfterDark.Core.Harvey.Fall.LateHeart.4": "Hey, what are you doing out here?$a#$n#Someone in your condition shouldn't be running around the town like this, and you know that.$a#$b#...$a#$b#...#$b#Just make sure you get home at a decent hour, yeah?$s#$b#The only thing scarier than a flare up is a world without you, {{LPetName}}.$s",
+    "AfterDark.Core.Harvey.Fall.LateHeart.4": "Hey, what are you doing out here?$a#$b#Someone in your condition shouldn't be running around the town like this, and you know that.$a#$b#...$a#$b#...#$b#Just make sure you get home at a decent hour, yeah?$s#$b#The only thing scarier than a flare up is a world without you, {{LPetName}}.$s",
     "AfterDark.Core.Harvey.Fall.LateHeart.5": "Ugh, flu season is so taxing on my body. I know I should be grateful for the business but...$s#$b#Hey, here's an idea.#$b#Why don't you spend the day with me?#$b#I could keep an eye on your condition and you can get good company out of it.",
     "AfterDark.Core.Harvey.Fall.LateHeart.6": "D'you know if you suck too hard on someone's neck, you could burst an artery?#$b#I've seen it happen a few times in med school, so safe to say I got a pretty good understanding of when to stop.$h#$b#Or... When not to stop.$l",
     "AfterDark.Core.Harvey.Fall.LateHeart.7": "Brrr... It's chilly out today. I can't imagine how cold winter'll get.$s#$b#Make sure you're bundled up, yeah?#$b#Can't have the town's farmer getting sick before harvest season is over.",
@@ -354,7 +353,7 @@
     "AfterDark.Core.Harvey.Winter.LateHeart.13": "Here, this is for you. [72]#$b#Did you know that diamonds are actually made after being subjected to intense heat and pressure?#$b#I'd love to see how you'd turn out under similar conditions...$l",
     "AfterDark.Core.Harvey.Winter.LateHeart.14": "...$l#$b#Sorry, your cheeks have such a lovely pink glow to them in this weather.$h#$b#I swear, I wish you'd hide away in my apartment so only I could be the one to see you like this.$l",
 
-        /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
      ████  ███  █   █ █   █ █████ ████  █████  ███  █████ █████  ███  █   █ █████ 
     █     █   █ ██  █ █   █ █     █   █ █     █   █   █     █   █   █ ██  █ █     
     █     █   █ █ █ █  █ █  ████  ████  █████ █████   █     █   █   █ █ █ █ █████ 
@@ -384,9 +383,6 @@
     "AfterDark.Core.Harvey.Conversation.Starfruit": "Hm... I don't know how I feel about you growing so much starfruit, {{LPetName}}.$s#$b#Do take care not to indulge too much into your own supply.#$b#With your condition, they might have adverse effects on your kidney and...$s#$b#Huh, do I even have a dialysis machine anymore?$s", 
     "AfterDark.Core.Harvey.Conversation.Hops": "Did you know hops are classified as a sedative?#$b#Chemistry sure has a remarkable way of convincing the body to cooperate, doesn't it, {{LPetName}}?$l", 
     "AfterDark.Core.Harvey.Conversation.Coffee": "Did you know coffee was one of many natural stimulants? I know it helps a lot when I'm working late at the office.$h#$b#You should try brewing some of the beans you grow, I'd love a chance to taste coffee straight from the source.",
-
-    // SVE
-    "AfterDark.Core.Harvey.Conversation.Cucumber": "%You overhear Harvey muttering something about having a craving for homemade pickles. Huh... Didn't you grow some cucumbers recently? It might be a good idea to make some.",
  
     "AfterDark.Core.Harvey.Mines.40": "You seem so set on diving deep in those mines don't you?$s#$b#I guess as your doctor I can't do too much about it but...$a#$b#Oh, how I wish you were a lot more careful with that disease of yours, {{LPetName}}.$s",
     "AfterDark.Core.Harvey.Mines.80": "80 floors?$s#$b#{{PetName}}, I've told you just how fragile your condition is.$s#$b#I'm beginning to think you're a glutton for punishment.$a",
@@ -558,8 +554,8 @@
     /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
      ENGAGEMENT
     ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- */
-    "AfterDark.Marriage.Harvey.Engagement.0": "",
-    "AfterDark.Marriage.Harvey.Engagement.1": "",
+    "AfterDark.Marriage.Harvey.Engagement.0": "Oh, there's so much to plan for our wedding...$s#$b#Ah, don't get me wrong though, I love doing this stuff!$h#$b#Don't worry your {{LDescript}} little head about anything, @.$l#$e#Oh, I'm just so excited to finally marry my soul mate.$h",
+    "AfterDark.Marriage.Harvey.Engagement.1": "...$l#$b#I'm so lucky, you know that?$l",
 
     /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
      PATIO
@@ -567,7 +563,7 @@
     "AfterDark.Marriage.Harvey.Patio.1": "It's so impressive how you've managed to maintain your farm so well with your condition.$h#$b#I'm trying to follow your lead with my own plants, but I guess only you have the green thumb.$s",
     "AfterDark.Marriage.Harvey.Patio.2": "Hm...#$e#Oh! {{PetName}}, there you are!$h#$b#I was just brushing up on a few anatomy poses, but...#$b#Ugh. These diagrams are nothing like the real thing.$s#$b#Care to help me study later?$l",
     "AfterDark.Marriage.Harvey.Patio.3": "...$l#$b#Sorry, I can't help but stare at you sometimes. You look {{LDescript}} under the sunlight, {{LPetName}}.$l#$b#...$l#$e#Fuck, I lost my place in this book...$s",
-    "AfterDark.Marriage.Harvey.Patio.4": "%You try and peek into the book he's reading, but he quickly shuts it.#$b#O-Oh! Petname... Uh... Sorry, I didn't see you there...$8#$b#What am I reading?#$b#Err... Don't you have a few crops to tend to or something?$s",
+    "AfterDark.Marriage.Harvey.Patio.4": "%You try and peek into the book he's reading, but he quickly shuts it.#$b#O-Oh! {{Petname}}... Uh... Sorry, I didn't see you there...$8#$b#What am I reading?#$b#Err... Don't you have a few crops to tend to or something?$s",
     "AfterDark.Marriage.Harvey.Patio.5": "Oh, hey.$l#$b#Say, I've been thinking about putting a little swing out here.#$b#It'd be nice to watch the sunset together on, don't you think?$l",
     "AfterDark.Marriage.Harvey.Patio.6": "Hmm... My plants out here aren't growing too well...$s#$b#D'you think you could help me out, {{LPetName}}? You're just so good at this whole gardening thing...$h",
     "AfterDark.Marriage.Harvey.Patio.7": "How are you feeling today, {{LPetName}}?#$b# I could go grab a few medical supplies from inside if you're needing a checkup.$l",
@@ -809,7 +805,7 @@
     "AfterDark.Marriage.Harvey.OneKid.2": "Ah, I know it wasn't easy, but I'm so happy we have %kid1 in our lives.$h#$b#Sometimes they really make me want a second...",
     "AfterDark.Marriage.Harvey.OneKid.3": "Oh, I can't wait until %kid1 gets older. I just know they're gonna love building little model aeroplanes with me.$h",
 
-    "AfterDark.Marriage.Harvey.TwoKids.0": "Can I just say how much I love how %Kid1 and %kid2 both look so much like you?#$n#I always hoped to have more of you to love.$l",
+    "AfterDark.Marriage.Harvey.TwoKids.0": "Can I just say how much I love how %Kid1 and %kid2 both look so much like you?#$b#I always hoped to have more of you to love.$l",
     "AfterDark.Marriage.Harvey.TwoKids.1": "Yesterday, %kid1 taught %kid2 how to say 'Papa'.$h#$b#I almost started crying on the spot, you should've seen them.",
     "AfterDark.Marriage.Harvey.TwoKids.2": "Life feels so perfect with you, {{LPetName}}.$l#$b#Ah~ Before I forget, I'm taking %kid1 and %kid2 out to town later, maybe you could meet us at Gus' for a late lunch?",
     "AfterDark.Marriage.Harvey.TwoKids.3": "Mmm... Sometimes I look at our kids and wonder which one'll turn into the doctor and the other a farmer.#$b#Maybe they'll throw us a curve ball and become neither.$h",
@@ -898,66 +894,66 @@
     "AfterDark.Gift.Harvey.GiftReaction.Hate.2": "...$s#$b#Is your condition acting up? I think it might be affecting your cognitive functions...$s",
     "AfterDark.Gift.Harvey.GiftReaction.Hate.3": "Hmm... How about you step into my office for an emergency appointment?$a#$b#I think there might be something wrong with you...$s#$v#It's unlike you to gift people stuff they hate...$s",
 
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.1": "Yoba, I used to down this stuff religiously in college.$h#$b#You'd think I'd slow down after I graduated but ever since leaving and starting my own practice I feel like I've started to drink more.$s#$b#Oh, thanks by the way.",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.2": "Oh, this smells incredible. Did you make it yourself?$h#$b#Thanks, @. This is just the pick-me-up I needed.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.3": "Ah, you spoil me, @.$h#$b#$y 'Did you pick up or brew this just for me?_Pick up._Ah, well, nonetheless thank you. It's just how I like it.$h_I brewed it for you._Oh... I'll treasure this then. Thank you, {{LPetName}}.$l'",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.4": "How did you know that that's exactly what I was wanting?#$b#Oh... And it's exactly how I like it too.$h#$b#You truly do spoil me, @.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.5": "Hmm... Oh, thank you.#$b#Did you happen to put any sugar in this?#$b#I know I should be the last person saying this, but I can't seem to get my mind off of sweet things lately.$h#$b#It's all I want to consume.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Coffee.6": "Ah~ What a pleasant aroma.$h#$b#$y 'Did you grow the coffee beans yourself?_Yes_Incredible! Whenever you make another batch of coffee, I'd love another cup. Thank you.$h_No_Ah, that's fine. I can't say no to a good cup of coffee no matter where it comes from. Thank you.$h",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.1": "Oh, perfect timing, I just finished my last cup.$h#$b#You really do know exactly what I need, don't you, my {{LDescript}} little {{LMarriageName}}?$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.2": "Mmmm... Coffee and my {{LDescript}} {{LMarriageName}}? I couldn't think of a better combo.$h#$b#Thank you, {{LPetName}}.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.3": "Mmmm... Thank you, but seeing you first thing in the morning gives me the right amount of energy nowadays.$h#$b#Though, I guess this doesn't hurt.",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.4": "Ah~ Thank you my love.$h#$b#Though this cup is amazing, it's no where near as strong as my addiction to you.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.5": "Sometimes I wonder if it's the coffee or you that perks me up in the mornings.$h#$b#I guess more studies need to be done, don't you agree?$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Coffee.6": "Oh, how sweet of you.$h#$b#I guess I do need to keep my energy, especially after...#$b#Well...$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.false.1": "Yoba, I used to down this stuff religiously in college.$h#$b#You'd think I'd slow down after I graduated but ever since leaving and starting my own practice I feel like I've started to drink more.$s#$b#Oh, thanks by the way.",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.false.2": "Oh, this smells incredible. Did you make it yourself?$h#$b#Thanks, @. This is just the pick-me-up I needed.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.false.3": "Ah, you spoil me, @.$h#$b#$y 'Did you pick up or brew this just for me?_Pick up._Ah, well, nonetheless thank you. It's just how I like it.$h_I brewed it for you._Oh... I'll treasure this then. Thank you, {{LPetName}}.$l'",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.false.4": "How did you know that that's exactly what I was wanting?#$b#Oh... And it's exactly how I like it too.$h#$b#You truly do spoil me, @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.false.5": "Hmm... Oh, thank you.#$b#Did you happen to put any sugar in this?#$b#I know I should be the last person saying this, but I can't seem to get my mind off of sweet things lately.$h#$b#It's all I want to consume.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.false.6": "Ah~ What a pleasant aroma.$h#$b#$y 'Did you grow the coffee beans yourself?_Yes_Incredible! Whenever you make another batch of coffee, I'd love another cup. Thank you.$h_No_Ah, that's fine. I can't say no to a good cup of coffee no matter where it comes from. Thank you.$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.true.1": "Oh, perfect timing, I just finished my last cup.$h#$b#You really do know exactly what I need, don't you, my {{LDescript}} little {{LMarriageName}}?$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.true.2": "Mmmm... Coffee and my {{LDescript}} {{LMarriageName}}? I couldn't think of a better combo.$h#$b#Thank you, {{LPetName}}.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.true.3": "Mmmm... Thank you, but seeing you first thing in the morning gives me the right amount of energy nowadays.$h#$b#Though, I guess this doesn't hurt.",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.true.4": "Ah~ Thank you my love.$h#$b#Though this cup is amazing, it's no where near as strong as my addiction to you.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.true.5": "Sometimes I wonder if it's the coffee or you that perks me up in the mornings.$h#$b#I guess more studies need to be done, don't you agree?$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Coffee.true.6": "Oh, how sweet of you.$h#$b#I guess I do need to keep my energy, especially after...#$b#Well...$l",
 
-    "AfterDark.Gift.Harvey.GiftReaction.Pickles.1": "Ooh, what vegetable did you make these with?#$b#Oh, don't tell me... Parsnips?!$h#$b#Wait... You didn't just buy these, did you? Man... I was hoping to get farm-fresh ones...$s",
-    "AfterDark.Gift.Harvey.GiftReaction.Pickles.2": "Did you make these yourself?$h#$b#Wow... I can't imagine what goes on inside that farm of yours...$l#$b#Ah, yes, yes, thank you! Agh, sorry, I'm just getting giddy thinking about how fresh these are.$7",
-    "AfterDark.Gift.Harvey.GiftReaction.Pickles.3": "Oh, this batch came in nicely, didn't it? What'd you use for the brine on this one?#$b#Please tell me you added a tad of garlic and red pepper flakes... It always adds a nice kick to them!$h",
-    "AfterDark.Gift.Harvey.GiftReaction.Pickles.4": "Ah~ It's so hard getting a fresh batch of pickles around here.$h#$b#I guess we're lucky to have a farmer right up the road, hm?$h#$b#Thanks, @.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.1": "Hmm... With how salty these are I don't know if they're the best for your condition, {{LPetName}}.$s#b#I guess it's good you have me here to eat them all for you, yeah?$h",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.2": "One of these days you're gonna have to teach me how you make these so well, {{LPetName}}.$h#$b#I can't let you do all the work around here, can I?",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.3": "Oh, is this from the batch I made?#$b#I just hope they turned out good.$h#$b#Here, why don't you have the first bite?[342]$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Pickles.4": "Hm? Oh, thank you.$h#$b#What'd you put in this batch, hm? It looks different than normal...",   
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.false.1": "Ooh, what vegetable did you make these with?#$b#Oh, don't tell me... Parsnips?!$h#$b#Wait... You didn't just buy these, did you? Man... I was hoping to get farm-fresh ones...$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.false.2": "Did you make these yourself?$h#$b#Wow... I can't imagine what goes on inside that farm of yours...$l#$b#Ah, yes, yes, thank you! Agh, sorry, I'm just getting giddy thinking about how fresh these are.$7",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.false.3": "Oh, this batch came in nicely, didn't it? What'd you use for the brine on this one?#$b#Please tell me you added a tad of garlic and red pepper flakes... It always adds a nice kick to them!$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.false.4": "Ah~ It's so hard getting a fresh batch of pickles around here.$h#$b#I guess we're lucky to have a farmer right up the road, hm?$h#$b#Thanks, @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.true.1": "Hmm... With how salty these are I don't know if they're the best for your condition, {{LPetName}}.$s#b#I guess it's good you have me here to eat them all for you, yeah?$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.true.2": "One of these days you're gonna have to teach me how you make these so well, {{LPetName}}.$h#$b#I can't let you do all the work around here, can I?",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.true.3": "Oh, is this from the batch I made?#$b#I just hope they turned out good.$h#$b#Here, why don't you have the first bite?[342]$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Pickles.true.4": "Hm? Oh, thank you.$h#$b#What'd you put in this batch, hm? It looks different than normal...",   
 
-    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.1": "Did you cook this yourself?#$b#Ah~ Dare I say this might even be better than Gus', but then again that may just be my soft spot for you speaking.$h#$b#Thank you, {{LPetName}}.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.2": "Ah~ This is one of the few things that'll keep me going in the same way a good cup of coffee does.$h#$b#This was very sweet of you, thanks @.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.SuperMeal.1": "Haha... Well, if this isn't just...$h#$b#Super.$h#$b#Sorry, was that too cheesy?$s",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.SuperMeal.2": "Mmmm... How'd you know I was craving a plate of this, hm?$h#$b#You know me so well, don't you, {{LPetName}}?$l",
+    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.false.1": "Did you cook this yourself?#$b#Ah~ Dare I say this might even be better than Gus', but then again that may just be my soft spot for you speaking.$h#$b#Thank you, {{LPetName}}.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.false.2": "Ah~ This is one of the few things that'll keep me going in the same way a good cup of coffee does.$h#$b#This was very sweet of you, thanks @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.true.1": "Haha... Well, if this isn't just...$h#$b#Super.$h#$b#Sorry, was that too cheesy?$s",
+    "AfterDark.Gift.Harvey.GiftReaction.SuperMeal.true.2": "Mmmm... How'd you know I was craving a plate of this, hm?$h#$b#You know me so well, don't you, {{LPetName}}?$l",
  
-    "AfterDark.Gift.Harvey.GiftReaction.TruffleOil": "Contrary to one's typical belief, this stuff actually promotes heart health.#$b#Plus... It's not too bad when drizzled on certain potato dishes...$h#$b#Thanks, @. I'll be sure to think of you when I use this next.",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.TruffleOil": "Oh, I always love cooking with this stuff.$h#$b#Have you tried it on pasta? Maybe I could share a recipe with you for a dish I love one of these days.#$b#Or... Maybe we could cook it together?$l",  
+    "AfterDark.Gift.Harvey.GiftReaction.TruffleOil.false": "Contrary to one's typical belief, this stuff actually promotes heart health.#$b#Plus... It's not too bad when drizzled on certain potato dishes...$h#$b#Thanks, @. I'll be sure to think of you when I use this next.",
+    "AfterDark.Gift.Harvey.GiftReaction.TruffleOil.true": "Oh, I always love cooking with this stuff.$h#$b#Have you tried it on pasta? Maybe I could share a recipe with you for a dish I love one of these days.#$b#Or... Maybe we could cook it together?$l",  
 
-    "AfterDark.Gift.Harvey.GiftReaction.Wine.1": "Ah~ In excess this tends to be detrimental to ones health.#$b#But... A glass every now and then isn't bad.$h#$b#Care to join me?$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Wine.2": "Mmmm... In small amounts even wine has some medicinal benefits.#$b#If given an opportunity, I'd love to sample more vintages from %farmname farm.$h#$b#Thank you.",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Wine.1": "Trying to get me drunk this early in the day, {{LPetName}}?$l#$b#Ah~ Maybe in a few hours I'll open this up and share a glass with you, yeah?$h",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Wine.2": "Oh, you're evil for this, {{LPetName}}.$h#$b#You know I can't say no to a good bottle of wine like this.$l#$b#How about I cook us up something that goes perfectly with this later, yeah? It can be a little date, just the two of us.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Wine.false.1": "Ah~ In excess this tends to be detrimental to ones health.#$b#But... A glass every now and then isn't bad.$h#$b#Care to join me?$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Wine.false.2": "Mmmm... In small amounts even wine has some medicinal benefits.#$b#If given an opportunity, I'd love to sample more vintages from %farmname farm.$h#$b#Thank you.",
+    "AfterDark.Gift.Harvey.GiftReaction.Wine.true.1": "Trying to get me drunk this early in the day, {{LPetName}}?$l#$b#Ah~ Maybe in a few hours I'll open this up and share a glass with you, yeah?$h",
+    "AfterDark.Gift.Harvey.GiftReaction.Wine.true.2": "Oh, you're evil for this, {{LPetName}}.$h#$b#You know I can't say no to a good bottle of wine like this.$l#$b#How about I cook us up something that goes perfectly with this later, yeah? It can be a little date, just the two of us.$l",
 
     // change to hate lmao  
-    "AfterDark.Gift.Harvey.GiftReaction.Apple.1": "...$s#$b#Have you ever heard the saying 'An apple a day keeps the doctor away?'#$b#I mean—I know they're good for your health, but... Not a fan. I mean, why give this to your doctor?$a#$b#Are you that eager to keep me away?$s",
-    "AfterDark.Gift.Harvey.GiftReaction.Apple.2": "...$s#$b#While they certainly do have some medicinal properties, they don't magically remove doctors from your vicinity.$s#$b#This one, however, will.$a",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Apple.1": "Even though we're married you still insist on the old saying about apples?$s#$b#{{PetName}}, you know there's nothing in this world that'll keep me away from you for long.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Apple.2": "{{PetName}}, how many times do I have to tell you?$s#$b#Though you keep trying, there's no way you're getting rid of this doctor.$a#$b#How about you eat it yourself since you're so keen on them?[613]$h",  
+    "AfterDark.Gift.Harvey.GiftReaction.Apple.false.1": "...$s#$b#Have you ever heard the saying 'An apple a day keeps the doctor away?'#$b#I mean—I know they're good for your health, but... Not a fan. I mean, why give this to your doctor?$a#$b#Are you that eager to keep me away?$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Apple.false.2": "...$s#$b#While they certainly do have some medicinal properties, they don't magically remove doctors from your vicinity.$s#$b#This one, however, will.$a",
+    "AfterDark.Gift.Harvey.GiftReaction.Apple.true.1": "Even though we're married you still insist on the old saying about apples?$s#$b#{{PetName}}, you know there's nothing in this world that'll keep me away from you for long.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Apple.true.2": "{{PetName}}, how many times do I have to tell you?$s#$b#Though you keep trying, there's no way you're getting rid of this doctor.$a#$b#How about you eat it yourself since you're so keen on them?[613]$h",  
     
-    "AfterDark.Gift.Harvey.GiftReaction.Cooking.1": "Ugh, I haven't had a homemade meal like this in a while.$h#$b#I could get used to you bringing me meals like this, @.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Cooking.2": "Ah!$h#$b#$y 'Did you get this from Gus?_No, I made it myself._Really? I didn't know you liked to cook. Thank you for looking out for me. I'm sure its delicious.$7_Yes, got it just for you._Oh, that's so sweet. You shouldn't have! Next time, it's my treat, promise!$h'",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Cooking.1": "Oh, but it was my turn to cook tonight!$h#$b#Ah~ Thank you, {{LPetName}}. I swear, your cooking always tastes better than mine.#$b#Maybe it's due to the fact that anything you create with those {{LDescript}} hands of yours is just heavenly.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.Cooking.2": "Mmmmm... Have I ever told you just how much I love when you cook for me?$l#$b#This smells amazing, thank you, {{LPetName}}.$h", 
+    "AfterDark.Gift.Harvey.GiftReaction.Cooking.false.1": "Ugh, I haven't had a homemade meal like this in a while.$h#$b#I could get used to you bringing me meals like this, @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Cooking.false.2": "Ah!$h#$b#$y 'Did you get this from Gus?_No, I made it myself._Really? I didn't know you liked to cook. Thank you for looking out for me. I'm sure its delicious.$7_Yes, got it just for you._Oh, that's so sweet. You shouldn't have! Next time, it's my treat, promise!$h'",
+    "AfterDark.Gift.Harvey.GiftReaction.Cooking.true.1": "Oh, but it was my turn to cook tonight!$h#$b#Ah~ Thank you, {{LPetName}}. I swear, your cooking always tastes better than mine.#$b#Maybe it's due to the fact that anything you create with those {{LDescript}} hands of yours is just heavenly.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Cooking.true.2": "Mmmmm... Have I ever told you just how much I love when you cook for me?$l#$b#This smells amazing, thank you, {{LPetName}}.$h", 
 
-    "AfterDark.Gift.Harvey.GiftReaction.StarDropTea": "This is a bit more fancy than the cup of joe I'm used to but...#$b#Oh! This is delicious. Thank you, {{LPetName}}.$h#$b#I think I might've found my latest addiction.$l#$e#...$s#$b#Don't tell my other patients I said that.$s",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.StarDropTea": "Oh~! I haven't had a cup of this in a hot minute...$h#$b#I swear, drinking this is almost as addicting as my daily coffee.#$b#Well... I guess not nearly as addicting as some other things I know of...$l", 
+    "AfterDark.Gift.Harvey.GiftReaction.StarDropTea.false": "This is a bit more fancy than the cup of joe I'm used to but...#$b#Oh! This is delicious. Thank you, {{LPetName}}.$h#$b#I think I might've found my latest addiction.$l#$e#...$s#$b#Don't tell my other patients I said that.$s",
+    "AfterDark.Gift.Harvey.GiftReaction.StarDropTea.true": "Oh~! I haven't had a cup of this in a hot minute...$h#$b#I swear, drinking this is almost as addicting as my daily coffee.#$b#Well... I guess not nearly as addicting as some other things I know of...$l", 
  
-    "AfterDark.Gift.Harvey.GiftReaction.RabbitsFoot": "Oh... Uh... Keeping it like this might not be fully sanitary, but properly preserved...#$b#I guess it's a precious gift, thank you. I could always use an extra leg of luck in my field of work.$h",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.RabbitsFoot": "Oh, look how perfectly preserved this is.$h#$b#Fascinating... And this came from our farm?#$b#You truly are a marvel at this stuff, you know that?$l#$b#Thanks for the extra luck, {{LPetName}}.$h",
+    "AfterDark.Gift.Harvey.GiftReaction.RabbitsFoot.false": "Oh... Uh... Keeping it like this might not be fully sanitary, but properly preserved...#$b#I guess it's a precious gift, thank you. I could always use an extra leg of luck in my field of work.$h",
+    "AfterDark.Gift.Harvey.GiftReaction.RabbitsFoot.true": "Oh, look how perfectly preserved this is.$h#$b#Fascinating... And this came from our farm?#$b#You truly are a marvel at this stuff, you know that?$l#$b#Thanks for the extra luck, {{LPetName}}.$h",
 
-    "AfterDark.Gift.Harvey.GiftReaction.PrismaticShard": "Ah~ It's always wonderful receiving a gift from you, but...$h#$b#You didn't venture too far down into the mines for this did you?$s#$b#{{Petname}}... In your condition you shouldn't stress yourself out just for me...$a",
-    "AfterDark.Gift.Harvey.GiftReaction.Married.PrismaticShard": "This is quite rare, where did you find it?#$b#Oh, and you're giving it to me? Ah~ I'm flattered, @. Thank you.$h#$b#Wait...$s#$b#This wasn't one of the ones I've given you, is it?$s",
+    "AfterDark.Gift.Harvey.GiftReaction.PrismaticShard.false": "Ah~ It's always wonderful receiving a gift from you, but...$h#$b#You didn't venture too far down into the mines for this did you?$s#$b#{{Petname}}... In your condition you shouldn't stress yourself out just for me...$a",
+    "AfterDark.Gift.Harvey.GiftReaction.PrismaticShard.true": "This is quite rare, where did you find it?#$b#Oh, and you're giving it to me? Ah~ I'm flattered, @. Thank you.$h#$b#Wait...$s#$b#This wasn't one of the ones I've given you, is it?$s",
 
     // Birthdays
-    "AfterDark.Gift.Harvey.GiftReaction.Positive.Birthday": "Ah~ For me? You didn't have to...#$b#Oh, I don't know what to say! It's been a while since I've received a gift on my birthday like this.$h#$b#Thank you, @.$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Positive.Married.Birthday": "Mmmm... I'm so lucky my {{LMarriageName}} knows me so well...$h#$b#Now, do you think I could get one extra gift for my birthday, {{LPetName}}?$l",
-    "AfterDark.Gift.Harvey.GiftReaction.Negative.Birthday": "I appreciate that you thought of me, but I truly have no use for stuff like this.$s#$b#Especially on my birthday...$s",
-    "AfterDark.Gift.Harvey.GiftReaction.Negative.Married.Birthday": "I guess since we're married I could try and pretend I like this...$s#$b#But seriously? For my birthday my {{LMarriageName}} gifts me this?$a",
+    "AfterDark.Gift.Harvey.GiftReaction.Positive.Birthday.false": "Ah~ For me? You didn't have to...#$b#Oh, I don't know what to say! It's been a while since I've received a gift on my birthday like this.$h#$b#Thank you, @.$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Positive.Birthday.true": "Mmmm... I'm so lucky my {{LMarriageName}} knows me so well...$h#$b#Now, do you think I could get one extra gift for my birthday, {{LPetName}}?$l",
+    "AfterDark.Gift.Harvey.GiftReaction.Negative.Birthday.false": "I appreciate that you thought of me, but I truly have no use for stuff like this.$s#$b#Especially on my birthday...$s",
+    "AfterDark.Gift.Harvey.GiftReaction.Negative.Birthday.true": "I guess since we're married I could try and pretend I like this...$s#$b#But seriously? For my birthday my {{LMarriageName}} gifts me this?$a",
 
     /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
     █   █  ███  █   █ █████ █████       ████  █████  ███  █      ███   ████ █   █ █████ 
@@ -1053,7 +1049,7 @@
     "AfterDark.Festival.Harvey.summer28.true.3": "I almost wonder what these jellyfish would look like from an aerial point of view...#$b#Though, probably wouldn't be nearly as lovely as you, {{LPetName}}.$l",
 
     // Fair
-    "AfterDark.Festival.Harvey.fall16.false.1": "I know my work isn't nearly as important as yours, granted you have a whole town to feed, but...$s#$b#I don't know... Do you think it'd defeat the purpose of a grange display if I put a few herbal remedies I've recently concocted?#$n#This competition always makes me feel so left out...$s",
+    "AfterDark.Festival.Harvey.fall16.false.1": "I know my work isn't nearly as important as yours, granted you have a whole town to feed, but...$s#$b#I don't know... Do you think it'd defeat the purpose of a grange display if I put a few herbal remedies I've recently concocted?#$b#This competition always makes me feel so left out...$s",
     "AfterDark.Festival.Harvey.fall16.false.2": "...$a#$b#Sorry, I'm still a little worked up over a fight I had with Pierre over some of his more... questionable stocking methods.$a#$b#Hm? What do I mean by 'questionable stocking methods'?#$b#Don't worry your {{LDescript}} little head about it. I can handle it.$h",
     "AfterDark.Festival.Harvey.fall16.false.3": "Mmmm... Are you sure you should be out here? You're looking a little sickly.#$b#Here, why don't I go ahead and set up your grange for you? Maybe play a few games on your behalf?$h#$b#Someone in your condition really shouldn't do too many strenuous activities...$s#$e#Oh, you got it? Right... I apologize if I overstepped.#$b#A doctor always worries about his patients, y'know?$h",
     "AfterDark.Festival.Harvey.fall16.true.1": "Hmm... I've really been wanting to try my hand at the strength test, but...$s#$b#Oh, how embarassing would it be if I failed in front of my {{LMarriageName}}!$8#$b#You wouldn't judge, right?$s",
@@ -1070,19 +1066,19 @@
 
     // Ice Festival
     "AfterDark.Festival.Harvey.winter8.false.1": "Are you participating this year, @?#$b#...You are?$8#$b#Well, just make sure not to strain yourself too much when reeling in the fish, yeah?$h",
-    "AfterDark.Festival.Harvey.winter8.false.2": "...$s#$b#Sorry, all the ice really makes it easy to get lost in thought.$h#$e#...#$b#What was I thinking about?#$b#Err... It's nothing really—Just...$s#$b#I don't know, taking a look, it's so easy to compare people to the ice around us.#$b#Beautiful, fragile, ephemeral...$s#$n#Though now that I'm hearing myself, I think I might just be going crazy from how cold it is out here.$h#$b#You are warm enough, right? ",
+    "AfterDark.Festival.Harvey.winter8.false.2": "...$s#$b#Sorry, all the ice really makes it easy to get lost in thought.$h#$e#...#$b#What was I thinking about?#$b#Err... It's nothing really—Just...$s#$b#I don't know, taking a look, it's so easy to compare people to the ice around us.#$b#Beautiful, fragile, ephemeral...$s#$b#Though now that I'm hearing myself, I think I might just be going crazy from how cold it is out here.$h#$b#You are warm enough, right? ",
     "AfterDark.Festival.Harvey.winter8.false.3": "Mmmm... Come closer, you have some snow in your hair.#$b#...#$b#There, I think I got it all.$l#$e#What? I can't worry about my favorite patient now?$l",
     "AfterDark.Festival.Harvey.winter8.true.1": "Careful not to fall in, {{LPetName}}.$s#$b#Though I am trained in CPR, I'd rather not experience the horror that'd be holding your limp body.$s",
     "AfterDark.Festival.Harvey.winter8.true.2": "Ugh, I can barely see anything with how bright the snow is...$s#$b#Though, so long as you're here, I don't think I need to look at anything else.$l",
     "AfterDark.Festival.Harvey.winter8.true.3": "Hmm... I wonder if the ice here is thick enough to skate on...#$b#Wouldn't that be a cute date for us?$h#$b#Oh, I'll have to ask Lewis about setting up a rink out here one of these days...",
 
     // Winter Star 
-    "AfterDark.Festival.Harvey.winter28.false.1": "This festival is set to last another few hours...#$b#If you get too cold, let me know and I'll open my clinic up for you, yeah?$h",
-    "AfterDark.Festival.Harvey.winter28.false.2": "Who'd you end up getting for your 'secret friend' this year?#$b#I'm sure anyone'd be lucky to get a gift from you.$s",
-    "AfterDark.Festival.Harvey.winter28.false.3": "Have I ever mentioned how fond I am of this festival?#$b#Ever since my parents died, I find myself cherishing those around me a lot more.$s#$b#It's just nice to have a formal event dedicated to that, y'know?",
-    "AfterDark.Festival.Harvey.winter28.true.1": "Hm? Oh, what am I wishing to get this year?#$b#I-Hah... Well, it's a bit embarassing to say, but I think I already received the best present of all.$h#$b#You.$l",
-    "AfterDark.Festival.Harvey.winter28.true.2": "Did you know mistletoe is actually poisonous to humans?#$b#It actually causes—#$b#Err, sorry. You know I can't help myself, {{LPetName}}.$h#$b#Though, despite its nature, I wouldn't mind conforming to another Winter Feast tradition with you and it sometime.$l",
-    "AfterDark.Festival.Harvey.winter28.true.3": "The holiday lights sure are pretty, aren't they, {{LPetName}}?$h#$b#Though, I don't think they could ever hold a candle to you.$l#$b#You really are the light of my life, you know that?$h",
+    "AfterDark.Festival.Harvey.winter25.false.1": "This festival is set to last another few hours...#$b#If you get too cold, let me know and I'll open my clinic up for you, yeah?$h",
+    "AfterDark.Festival.Harvey.winter25.false.2": "Who'd you end up getting for your 'secret friend' this year?#$b#I'm sure anyone'd be lucky to get a gift from you.$s",
+    "AfterDark.Festival.Harvey.winter25.false.3": "Have I ever mentioned how fond I am of this festival?#$b#Ever since my parents died, I find myself cherishing those around me a lot more.$s#$b#It's just nice to have a formal event dedicated to that, y'know?",
+    "AfterDark.Festival.Harvey.winter25.true.1": "Hm? Oh, what am I wishing to get this year?#$b#I-Hah... Well, it's a bit embarassing to say, but I think I already received the best present of all.$h#$b#You.$l",
+    "AfterDark.Festival.Harvey.winter25.true.2": "Did you know mistletoe is actually poisonous to humans?#$b#It actually causes—#$b#Err, sorry. You know I can't help myself, {{LPetName}}.$h#$b#Though, despite its nature, I wouldn't mind conforming to another Winter Feast tradition with you and it sometime.$l",
+    "AfterDark.Festival.Harvey.winter25.true.3": "The holiday lights sure are pretty, aren't they, {{LPetName}}?$h#$b#Though, I don't think they could ever hold a candle to you.$l#$b#You really are the light of my life, you know that?$h",
 
     /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
     █████ █████ ████  █████ █   █  ████ █████ 
@@ -1092,24 +1088,32 @@
     █████   █   █   █ █████ █   █  ███  █████  
     ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- */
 
+    /*
+    Thank you:
+    - kii.ri
+    - sleepysaratonin
+    */
+
     "AfterDark.Strings.Harvey.Radio": "%Harvey looks busy right now.",
-    "AfterDark.Strings.Harvey.Examine": "Now just hold still... Take a deep breath for me.$u", 
+    "AfterDark.Strings.Harvey.Examine": "Hold still... Take a deep breath for me.$u", 
 
-    "AfterDark.Strings.Harvey.HarveyRoom.1": "A comparison between fighter planes of the Ferngill Republic and the Gotoro Empire.",
-    "AfterDark.Strings.Harvey.HarveyRoom.2": "There's a beautiful view of the sky above Stardew Valley.",
-    "AfterDark.Strings.Harvey.HarveyRoom.3": "It's Harvey's model airplane collection.",
-    "AfterDark.Strings.Harvey.HarveyRoom.4": "It's Harvey's model airplane collection.",
-    "AfterDark.Strings.Harvey.HarveyRoom.5": "It's a complicated radio broadcasting set.",
-    "AfterDark.Strings.Harvey.HarveyRoom.6": "It's a complicated radio broadcasting set.",
-    "AfterDark.Strings.Harvey.HarveyRoom.7": "There's a tape inside: 'Anthology Of Classic Jazz'",
-    "AfterDark.Strings.Harvey.HarveyRoom.8": "'Do-It-Yourself! Knee Surgery'",
-    "AfterDark.Strings.Harvey.HarveyRoom.9": "'The Lone Ranger Of Pulmonary Hypertension'",
-    "AfterDark.Strings.Harvey.HarveyRoom.10": "You didn't find anything, and now your hands smell bad.",
-    "AfterDark.Strings.Harvey.HarveyRoom.11": "It looks well used.",
-    "AfterDark.Strings.Harvey.HarveyRoom.12": "It's full of convenience food.",
-    "AfterDark.Strings.Harvey.HarveyRoom.13": "Ground-To-Air Radio Protocol",
-    "AfterDark.Strings.Harvey.HarveyRoom.14": "It's a pretty standard TV set. It's set to the history station.",
+    "AfterDark.Strings.Harvey.HarveyRoom.1": "A comparison between fighter planes of the Ferngill Republic and the Gotoro Empire. Looks like there's something sticking out behind it...#You slowly peel off the comparison photo, revealing... Is that a map of your farm?",
+    "AfterDark.Strings.Harvey.HarveyRoom.2": "You stare out the window, noticing foliage piling up behind Harvey's office. Yoba, looks like he might need some help clea—#Is that one of your old farm tools down there?",
+    "AfterDark.Strings.Harvey.HarveyRoom.3": "It's Harvey's model airplane collection. Huh... Is that a miniature of... you?",
+    "AfterDark.Strings.Harvey.HarveyRoom.4": "As you look closer, you notice one of the planes has numbers matching your birthday.",
+    "AfterDark.Strings.Harvey.HarveyRoom.5": "It's a complicated radio broadcasting set. Taped to the side is a list of frequently visted stations.",
+    "AfterDark.Strings.Harvey.HarveyRoom.6": "You notice a few dried coffee cup stains surrounding the radio.",
+    "AfterDark.Strings.Harvey.HarveyRoom.7": "There's a tape inside: 'Observations of Patient F'.#You decide to play the tape, Harvey's voice immediately filling your ears. He lists off a few descriptors which match yours exactly.#Is patient 'F' you? There's no way... When did he take these?",
+    "AfterDark.Strings.Harvey.HarveyRoom.8": "Looks like a study done on some of the latest medications relating to anesthesia. Huh... Is that blood on the corner?",
+    "AfterDark.Strings.Harvey.HarveyRoom.9": "As you open the latest issue on medicinal herbs and their functionalities, a photo of you falls out.",
+    "AfterDark.Strings.Harvey.HarveyRoom.10": "You didn't find anything, and now your hands smell bad.#I guess being nosey doesn't always pay off...",
+    "AfterDark.Strings.Harvey.HarveyRoom.11": "There's a sticky note taped to the microwave door:#'43 days since last microwave meal eaten'",
+    "AfterDark.Strings.Harvey.HarveyRoom.12": "Though otherwise barren, a few take-out containers from Gus' sit on the top shelf.",
+    "AfterDark.Strings.Harvey.HarveyRoom.13": "Oxytocin and its Relation to Romance",
+    "AfterDark.Strings.Harvey.HarveyRoom.14": "Despite the screen being warm, dust lines the top of the TV. As you turn the set back on, you notice it's set to a rerun of General Hospital.",
 
+    /*
+    // include in full release
     "AfterDark.Strings.Harvey.Hospital.1": "The sign of the vessel. It's here to comfort those who believe in Yoba.",
     "AfterDark.Strings.Harvey.Hospital.2": "It's a sample jar. Better not put your fingers in there.",
     "AfterDark.Strings.Harvey.Hospital.3": "It's probably not a good idea to stick your hands in there. It's full of used syringes, dirty swabs, and little nozzles that Harvey stuck into people's ears.",
@@ -1117,14 +1121,15 @@
     "AfterDark.Strings.Harvey.Hospital.5": "'Don't spread disease... Cover your sneeze!'",
     "AfterDark.Strings.Harvey.Hospital.6": "This clinic is licensed for medical practice by the Ferngill Republic Health Authority.",
     "AfterDark.Strings.Harvey.Hospital.7": "Hey, this plant's fake!",
+    */
 
-    "AfterDark.Strings.Harvey.Fri.000": "This stuff can definitely be incorporated into a healthy diet.",
-    "AfterDark.Strings.Harvey.marriageJob.000": "Hi Honey. What are you doing at the clinic?#$e#Ah, you just came to see me. That's nice.$h",
-    "AfterDark.Strings.Harvey.Fri.001": "I'm just putting away these groceries.",
-    "AfterDark.Strings.Harvey.marriage.Mon.001": "The sound of running water is relaxing for me.",
-    "AfterDark.Strings.Harvey.marriage.Mon.000": "Hi! I'm just shopping for some essentials, so I can continue to cook healthy meals for us.",
-    "AfterDark.Strings.Harvey.Sat.000": "I'm just putting away these groceries.",
-    "AfterDark.Strings.Harvey.winter.15.000": "Winter can be a dreary season, but events like this make it a little brighter!"
+    "AfterDark.Strings.Harvey.Fri.000": "%You peak into Harvey's basket, noticing a few crops you sold Pierre peaking through a few boxes of essentials.#$b#Oh, hey.$h#$b#Oh, the crops? Yeah, I was hoping to start eating healthier.#$b#Something about practicing what you preach, I guess.$h",
+    "AfterDark.Strings.Harvey.marriageJob.000": "Hey, what are you doing here at the clinic?$h#$e#Ah, I swear today was so dreadful until you showed up, {{LPetName}}.$l",
+    "AfterDark.Strings.Harvey.Fri.001": "Did you need something? I'm just putting away these groceries.",
+    "AfterDark.Strings.Harvey.marriage.Mon.001": "Don't you just love the sound of running water? It's so soothing to me.$h#$b#That, and it reminds me of another thing I truly love.$l",
+    "AfterDark.Strings.Harvey.marriage.Mon.000": "Funny running into you here.$h#$b#Don't worry, I'll bring you back something good to eat, {{LPetName}}.$l",
+    "AfterDark.Strings.Harvey.Sat.000": "I guess these groceries won't put themselves away...$s",
+    "AfterDark.Strings.Harvey.winter.15.000": "I've always hated how dreary winter can get, but events like this always add a little sparkle back into the season.$h#$b#Don't you agree?"
 
     /*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
     █████ █   █ █████ █   █ █████ █████ 

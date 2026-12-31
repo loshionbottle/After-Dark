@@ -1,17 +1,11 @@
 {
-    "Name": "[CP] After Dark Series - Harvey",
+    "Name": "[CP] After Dark Series - Harvey [BETA]",
     "Author": "loshionbottle & bruhmoment",
-    "Description": "Adds over 450 lines of dialogue and creepy ass yandere events for Harvey.",
-    "Version": "1.0.0",
+    "Description": "Adds over 700 lines of dialogue for Harvey.",
+    "Version": "3.0.0",
     "UniqueID": "bruhbottle.harveyafterdark",
     "UpdateKeys": [ "" ],
     "ContentPackFor": {
       "UniqueID": "Pathoschild.ContentPatcher"
-    },
-    "Dependencies": [
-      {
-        "UniqueID": "caterbottle.shadowsafterdark",
-        "IsRequired": true
-      }
-    ]
+    }
 }
